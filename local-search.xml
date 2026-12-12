@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  
+  
+  
+  <entry>
+    <title>我的博客自动化系统完整生命周期</title>
+    <link href="/2026/12/15/%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2%E8%87%AA%E5%8A%A8%E5%8C%96%E7%B3%BB%E7%BB%9F%E5%AE%8C%E6%95%B4%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F/"/>
+    <url>/2026/12/15/%E6%88%91%E7%9A%84%E5%8D%9A%E5%AE%A2%E8%87%AA%E5%8A%A8%E5%8C%96%E7%B3%BB%E7%BB%9F%E5%AE%8C%E6%95%B4%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F/</url>
+    
+    <content type="html"><![CDATA[<style>/* ob-callout-style */.ob-callout{margin:1.2rem 0;padding:.85rem 1rem;border-left:3px solid var(--oc-color);border-radius:0 10px 10px 0;background:var(--oc-bg);box-shadow:0 2px 8px rgba(0,0,0,.05)}.ob-callout-title{display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem;color:var(--oc-color);font-size:.92rem;font-weight:600;line-height:1.5}.ob-callout-icon{font-size:1rem;line-height:1}.ob-callout-body{font-size:.88rem;line-height:1.75;opacity:.9}.ob-callout-body p{margin:.3rem 0}.ob-callout-body p:first-child{margin-top:0}.ob-callout-body p:last-child{margin-bottom:0}</style><div class="ob-callout" style="--oc-color:#4a8ef0;--oc-bg:rgba(74,142,240,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">📝</span><strong>这篇是总览</strong></div><div class="ob-callout-body">前面几篇分别讲了书签同步、书签导航页、文章同步。<br>它们其实是<strong>两条独立链路 + 一个共同出口</strong>，这篇用一张图串起来。</div></div><h1 id="我的博客自动化系统完整生命周期"><a href="#我的博客自动化系统完整生命周期" class="headerlink" title="我的博客自动化系统完整生命周期"></a>我的博客自动化系统完整生命周期</h1><h2 id="🧭-全景图"><a href="#🧭-全景图" class="headerlink" title="🧭 全景图"></a>🧭 全景图</h2><p><img src="/img/post/flow-lifecycle.svg"></p><p>两个入口——浏览器书签和 Obsidian 笔记——最后都变成静态网页发布出去。</p><h2 id="📊-两条链路对照"><a href="#📊-两条链路对照" class="headerlink" title="📊 两条链路对照"></a>📊 两条链路对照</h2><table><thead><tr><th align="left">维度</th><th align="left">书签链路</th><th align="left">文章链路</th></tr></thead><tbody><tr><td align="left">我在哪操作</td><td align="left">Chrome &#x2F; Edge 收藏</td><td align="left">Obsidian 写文章</td></tr><tr><td align="left">中间存储</td><td align="left">书签 Git 仓库</td><td align="left">Hexo 本地目录</td></tr><tr><td align="left">怎么进博客</td><td align="left">Actions 直接拉 xbel 渲染</td><td align="left">镜像脚本复制到本地再 push</td></tr><tr><td align="left">更新频率</td><td align="left">每天凌晨</td><td align="left">每天 09:00</td></tr><tr><td align="left">删除怎么传</td><td align="left">浏览器删，Floccus 同步</td><td align="left">Obsidian 删，镜像脚本删</td></tr></tbody></table><h2 id="💡-为什么这样设计"><a href="#💡-为什么这样设计" class="headerlink" title="💡 为什么这样设计"></a>💡 为什么这样设计</h2><p>核心原则只有一条：<strong>每个环节只有一个数据源</strong>。</p><ul><li>书签的唯一源头是浏览器，Git 仓库只是中转，博客页面只是展示</li><li>文章的唯一源头是 Obsidian，本地目录只是中转，博客页面只是展示</li></ul><div class="ob-callout" style="--oc-color:#2fa36b;--oc-bg:rgba(47,163,107,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">💡</span><strong>好处</strong></div><div class="ob-callout-body">有了唯一源头，就不用纠结”两边不一样听谁的”——永远听源头的。</div></div><h2 id="👤-我每天要做什么"><a href="#👤-我每天要做什么" class="headerlink" title="👤 我每天要做什么"></a>👤 我每天要做什么</h2><p>几乎什么都不用做：</p><table><thead><tr><th align="left">场景</th><th align="left">我的动作</th><th align="left">系统动作</th></tr></thead><tbody><tr><td align="left">看到一个好网站</td><td align="left">Chrome 里收藏</td><td align="left">自动同步、自动上线</td></tr><tr><td align="left">想写一篇教程</td><td align="left">Obsidian 里新建、写好</td><td align="left">自动同步、自动上线</td></tr><tr><td align="left">某篇过时了</td><td align="left">Obsidian 里删掉</td><td align="left">自动同步删除</td></tr><tr><td align="left">想改博客样式</td><td align="left">改本地 Hexo 样式文件</td><td align="left">push 后自动上线</td></tr><tr><td align="left">想立刻看到更新</td><td align="left">点一下 Actions 的手动按钮</td><td align="left">立即构建发布</td></tr></tbody></table><h2 id="🔑-关键设计决策"><a href="#🔑-关键设计决策" class="headerlink" title="🔑 关键设计决策"></a>🔑 关键设计决策</h2><table><thead><tr><th align="left">决策</th><th align="left">为什么</th></tr></thead><tbody><tr><td align="left">书签用 Git 中转，不直连博客</td><td align="left">云端构建读不到本地文件，必须经过 Git</td></tr><tr><td align="left">书签页样式内联</td><td align="left">不依赖主题，主题升级不影响</td></tr><tr><td align="left">文章用镜像而非插件直推</td><td align="left">本地目录保持主线，改样式不冲突</td></tr><tr><td align="left">用严格镜像</td><td align="left">Obsidian 是唯一源头，删文章只需在一个地方操作</td></tr><tr><td align="left">定时而非实时触发</td><td align="left">更新不频繁，定时足够且省构建额度</td></tr><tr><td align="left">敏感信息过滤</td><td align="left">内网地址、会话参数不进公网页面</td></tr></tbody></table><h2 id="🔒-安全边界"><a href="#🔒-安全边界" class="headerlink" title="🔒 安全边界"></a>🔒 安全边界</h2><ol><li>书签 Git 仓库必须保持私有（里面有完整书签，含内网地址）</li><li>密钥只放在 GitHub Secrets 和扩展配置里，不写进任何文章或代码</li><li>公开页面只显示过滤后的内容</li><li>文章和文档里不出现 token、私钥、个人信息</li></ol><h2 id="✨-写在最后"><a href="#✨-写在最后" class="headerlink" title="✨ 写在最后"></a>✨ 写在最后</h2><p>整套系统搭好后，复杂的事情都发生在背后：同步、构建、发布全部自动化。<br>我面对的只有两个简单的动作——<strong>收藏</strong>，和<strong>写作</strong>。</p><div class="ob-callout" style="--oc-color:#8b7bff;--oc-bg:rgba(139,123,255,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">💬</span><strong>一句话</strong></div><div class="ob-callout-body">把复杂留给自己，把简单留给日常。这就是自动化该有的样子。</div></div>]]></content>
+    
+    
+    <categories>
+      
+      <category>自动化</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>总结</tag>
+      
+      <tag>生命周期</tag>
+      
+      <tag>自动化</tag>
+      
+      <tag>hexo</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>把 Obsidian 文章同步到博客</title>
+    <link href="/2026/12/14/%E6%8A%8AObsidian%E6%96%87%E7%AB%A0%E5%90%8C%E6%AD%A5%E5%88%B0%E5%8D%9A%E5%AE%A2/"/>
+    <url>/2026/12/14/%E6%8A%8AObsidian%E6%96%87%E7%AB%A0%E5%90%8C%E6%AD%A5%E5%88%B0%E5%8D%9A%E5%AE%A2/</url>
+    
+    <content type="html"><![CDATA[<style>/* ob-callout-style */.ob-callout{margin:1.2rem 0;padding:.85rem 1rem;border-left:3px solid var(--oc-color);border-radius:0 10px 10px 0;background:var(--oc-bg);box-shadow:0 2px 8px rgba(0,0,0,.05)}.ob-callout-title{display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem;color:var(--oc-color);font-size:.92rem;font-weight:600;line-height:1.5}.ob-callout-icon{font-size:1rem;line-height:1}.ob-callout-body{font-size:.88rem;line-height:1.75;opacity:.9}.ob-callout-body p{margin:.3rem 0}.ob-callout-body p:first-child{margin-top:0}.ob-callout-body p:last-child{margin-bottom:0}</style><div class="ob-callout" style="--oc-color:#4a8ef0;--oc-bg:rgba(74,142,240,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">📝</span><strong>这篇解决什么</strong></div><div class="ob-callout-body">用 Obsidian 记笔记，博客是 Hexo 静态站。以前发一篇要复制、改格式、手动 push。<br>目标：<strong>只在 Obsidian 里写，剩下的自动同步</strong>。</div></div><h1 id="把-Obsidian-文章同步到博客"><a href="#把-Obsidian-文章同步到博客" class="headerlink" title="把 Obsidian 文章同步到博客"></a>把 Obsidian 文章同步到博客</h1><h2 id="🎯-为什么不直接用插件"><a href="#🎯-为什么不直接用插件" class="headerlink" title="🎯 为什么不直接用插件"></a>🎯 为什么不直接用插件</h2><p>社区有”Obsidian 直推 GitHub”的插件，但没用。原因：</p><table><thead><tr><th align="left">方案</th><th align="left">问题</th></tr></thead><tbody><tr><td align="left">插件直推 GitHub</td><td align="left">绕过本地博客目录，本地改样式和插件推送各走各的，容易分叉</td></tr><tr><td align="left">镜像到本地再 push（选用）</td><td align="left">本地目录始终是主线，改样式照旧，写作也不受影响</td></tr></tbody></table><p><strong>Obsidian 负责写，本地博客目录负责构建，GitHub 负责发布</strong>，各司其职。</p><h2 id="🔄-核心思路"><a href="#🔄-核心思路" class="headerlink" title="🔄 核心思路"></a>🔄 核心思路</h2><p>在 Obsidian 库里建一个专门的 <code>blog</code> 文件夹，只有这里的文章会被发布。脚本以它为源头，做”严格镜像”到博客文章目录。</p><p><img src="/img/post/flow-article-sync.svg"></p><h2 id="🪞-什么是”严格镜像”"><a href="#🪞-什么是”严格镜像”" class="headerlink" title="🪞 什么是”严格镜像”"></a>🪞 什么是”严格镜像”</h2><p><strong>源头有什么，目标就有什么；源头删了，目标也删</strong>。</p><table><thead><tr><th align="left">在 Obsidian 的操作</th><th align="left">博客的变化</th></tr></thead><tbody><tr><td align="left">新建一篇文章</td><td align="left">博客多一篇</td></tr><tr><td align="left">修改一篇文章</td><td align="left">博客跟着更新</td></tr><tr><td align="left">删除一篇文章</td><td align="left">博客也删掉</td></tr></tbody></table><div class="ob-callout" style="--oc-color:#d0486a;--oc-bg:rgba(208,72,106,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">❗</span><strong>重要</strong></div><div class="ob-callout-body">文章过时了，在 Obsidian 里删掉就行，博客和线上会跟着删。<br>前提是同步跑过一次——可等定时任务，也可手动跑。</div></div><h2 id="📝-文章格式"><a href="#📝-文章格式" class="headerlink" title="📝 文章格式"></a>📝 文章格式</h2><p>每篇文章开头用固定格式告诉 Hexo 怎么归类：</p><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><code class="hljs yaml"><span class="hljs-meta">---</span><br><span class="hljs-attr">title:</span> <span class="hljs-string">文章标题</span><br><span class="hljs-attr">date:</span> <span class="hljs-number">2026-12-14</span><br><span class="hljs-attr">categories:</span> [<span class="hljs-string">自动化</span>]<br><span class="hljs-attr">tags:</span> [<span class="hljs-string">obsidian</span>, <span class="hljs-string">hexo</span>]<br><span class="hljs-attr">excerpt:</span> <span class="hljs-string">一两句话简介</span><br><span class="hljs-meta">---</span><br></code></pre></td></tr></table></figure><table><thead><tr><th align="left">字段</th><th align="left">作用</th></tr></thead><tbody><tr><td align="left"><code>title</code></td><td align="left">文章标题</td></tr><tr><td align="left"><code>date</code></td><td align="left">决定文章网址（年&#x2F;月&#x2F;日）</td></tr><tr><td align="left"><code>categories</code></td><td align="left">分类</td></tr><tr><td align="left"><code>tags</code></td><td align="left">标签</td></tr><tr><td align="left"><code>excerpt</code></td><td align="left">列表页摘要</td></tr></tbody></table><p>按这个格式写，同步过去直接生成，不用再手工改。</p><h2 id="🖼️-图片怎么办"><a href="#🖼️-图片怎么办" class="headerlink" title="🖼️ 图片怎么办"></a>🖼️ 图片怎么办</h2><p>文章里的图统一放 <code>blog/img</code> 文件夹，同步时一起搬到博客图片目录。文章里用相对路径引用，图和文章一起走，不会断图。</p><h2 id="⏰-自动同步怎么配"><a href="#⏰-自动同步怎么配" class="headerlink" title="⏰ 自动同步怎么配"></a>⏰ 自动同步怎么配</h2><p>用 DSH 自带的定时任务，每天跑一次：</p><p><img src="/img/post/flow-article-schedule.svg"></p><p>用 DSH Schedule 而不是 Windows 计划任务：前者系统自带，权限问题少，更可控。</p><h2 id="⚠️-一个必须记住的规矩"><a href="#⚠️-一个必须记住的规矩" class="headerlink" title="⚠️ 一个必须记住的规矩"></a>⚠️ 一个必须记住的规矩</h2><div class="ob-callout" style="--oc-color:#e0a020;--oc-bg:rgba(224,160,32,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">⚠️</span><strong>不要手动加文章</strong></div><div class="ob-callout-body">不要在博客的 <code>source/_posts</code> 里手动加文章——那是镜像出来的目录，<br>手动加的会被下次同步删掉。<strong>所有文章都从 Obsidian 走</strong>。</div></div><hr><p>写作流程变成：Obsidian 里新建 → 填好格式 → 写完不用管 → 每天自动同步上线。删文章也一样。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>自动化</category>
+      
+      <category>Obsidian</category>
+      
+      <category>Hexo</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>hexo</tag>
+      
+      <tag>obsidian</tag>
+      
+      <tag>同步</tag>
+      
+      <tag>写作</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>把书签接到博客导航页</title>
+    <link href="/2026/12/13/%E6%8A%8A%E4%B9%A6%E7%AD%BE%E6%8E%A5%E5%88%B0%E5%8D%9A%E5%AE%A2%E5%AF%BC%E8%88%AA%E9%A1%B5/"/>
+    <url>/2026/12/13/%E6%8A%8A%E4%B9%A6%E7%AD%BE%E6%8E%A5%E5%88%B0%E5%8D%9A%E5%AE%A2%E5%AF%BC%E8%88%AA%E9%A1%B5/</url>
+    
+    <content type="html"><![CDATA[<style>/* ob-callout-style */.ob-callout{margin:1.2rem 0;padding:.85rem 1rem;border-left:3px solid var(--oc-color);border-radius:0 10px 10px 0;background:var(--oc-bg);box-shadow:0 2px 8px rgba(0,0,0,.05)}.ob-callout-title{display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem;color:var(--oc-color);font-size:.92rem;font-weight:600;line-height:1.5}.ob-callout-icon{font-size:1rem;line-height:1}.ob-callout-body{font-size:.88rem;line-height:1.75;opacity:.9}.ob-callout-body p{margin:.3rem 0}.ob-callout-body p:first-child{margin-top:0}.ob-callout-body p:last-child{margin-bottom:0}</style><div class="ob-callout" style="--oc-color:#4a8ef0;--oc-bg:rgba(74,142,240,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">📝</span><strong>这篇解决什么</strong></div><div class="ob-callout-body">书签已经躺在 Git 仓库的 <code>bookmarks.xbel</code> 里了。<br>现在要把它变成博客上的一个页面 <code>/bookmarks/</code>，并且每天自动更新。</div></div><h1 id="把书签接到博客导航页"><a href="#把书签接到博客导航页" class="headerlink" title="把书签接到博客导航页"></a>把书签接到博客导航页</h1><h2 id="🎯-一句话思路"><a href="#🎯-一句话思路" class="headerlink" title="🎯 一句话思路"></a>🎯 一句话思路</h2><p>博客是 Hexo 静态站，网页在构建时生成。所以流程是：</p><p><img src="/img/post/flow-bookmarks-to-blog.svg"></p><div class="ob-callout" style="--oc-color:#d0486a;--oc-bg:rgba(208,72,106,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">❗</span><strong>关键点</strong></div><div class="ob-callout-body">博客构建在 GitHub 云端跑，<strong>读不到你电脑上的任何文件</strong>。<br>所以书签必须先推到 Git 仓库，云端才能拉到。</div></div><h2 id="🧩-书签页是怎么生成的"><a href="#🧩-书签页是怎么生成的" class="headerlink" title="🧩 书签页是怎么生成的"></a>🧩 书签页是怎么生成的</h2><p>Hexo 项目里放一个生成器脚本，工作分四步：</p><ol><li><strong>读取 xbel</strong>：把 XML 解析成”文件夹 + 链接”的树</li><li><strong>整理层级</strong>：抹掉浏览器根容器，剩下四层结构</li><li><strong>过滤清洗</strong>：内网地址不发布，会话参数去掉</li><li><strong>渲染页面</strong>：输出带搜索、带分类导航的静态页</li></ol><p>页面样式全部写在生成器里，不依赖主题样式——主题升级不会影响它。</p><h2 id="🔒-为什么要过滤"><a href="#🔒-为什么要过滤" class="headerlink" title="🔒 为什么要过滤"></a>🔒 为什么要过滤</h2><p>书签里有一些不适合公开的链接：</p><table><thead><tr><th align="left">类型</th><th align="left">例子</th><th align="left">处理</th></tr></thead><tbody><tr><td align="left">公司内网</td><td align="left">内网 SVN 地址</td><td align="left">不发布</td></tr><tr><td align="left">公司 VPN</td><td align="left">VPN 登录入口</td><td align="left">不发布</td></tr><tr><td align="left">本机服务</td><td align="left">127.0.0.1 开头的地址</td><td align="left">不发布</td></tr><tr><td align="left">带登录态</td><td align="left">URL 里带会话参数的邮箱</td><td align="left">清洗参数</td></tr></tbody></table><div class="ob-callout" style="--oc-color:#e0a020;--oc-bg:rgba(224,160,32,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">⚠️</span><strong>注意</strong></div><div class="ob-callout-body">过滤只发生在”生成网页”时，<strong>Git 仓库里的书签仍是完整的</strong>。<br>所以那个仓库必须保持私有。</div></div><h2 id="⏰-定时构建怎么配"><a href="#⏰-定时构建怎么配" class="headerlink" title="⏰ 定时构建怎么配"></a>⏰ 定时构建怎么配</h2><p>用 GitHub Actions 写个工作流，核心就几步：</p><p><img src="/img/post/flow-scheduled-build.svg"></p><p>选”每天一次”而不是”书签一变就触发”：更新不频繁，一天一次足够，还省构建额度。工作流里留了”手动运行”按钮，想立刻更新就点一下。</p><h2 id="📎-手工链接怎么处理"><a href="#📎-手工链接怎么处理" class="headerlink" title="📎 手工链接怎么处理"></a>📎 手工链接怎么处理</h2><p>有些链接不在书签栏里，但又想显示（比如从旧工具页搬过来的），单独放在一个文件里，构建时和书签合并。</p><div class="ob-callout" style="--oc-color:#2fa36b;--oc-bg:rgba(47,163,107,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">💡</span><strong>为什么要分开</strong></div><div class="ob-callout-body">书签文件每次同步都会被重写，手写内容放进去会被冲掉。<br>分开放，两份互不干扰。</div></div><hr><p>整条链路：浏览器收藏 → Floccus 推仓库 → Actions 定时拉 → 生成器渲染 → Pages 发布。下一步是把 Obsidian 的文章也接进来。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>自动化</category>
+      
+      <category>Hexo</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>hexo</tag>
+      
+      <tag>书签</tag>
+      
+      <tag>github-actions</tag>
+      
+      <tag>静态站</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>用 Floccus 同步两个浏览器书签</title>
+    <link href="/2026/12/12/%E7%94%A8Floccus%E5%90%8C%E6%AD%A5%E4%B8%A4%E4%B8%AA%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE/"/>
+    <url>/2026/12/12/%E7%94%A8Floccus%E5%90%8C%E6%AD%A5%E4%B8%A4%E4%B8%AA%E6%B5%8F%E8%A7%88%E5%99%A8%E4%B9%A6%E7%AD%BE/</url>
+    
+    <content type="html"><![CDATA[<style>/* ob-callout-style */.ob-callout{margin:1.2rem 0;padding:.85rem 1rem;border-left:3px solid var(--oc-color);border-radius:0 10px 10px 0;background:var(--oc-bg);box-shadow:0 2px 8px rgba(0,0,0,.05)}.ob-callout-title{display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem;color:var(--oc-color);font-size:.92rem;font-weight:600;line-height:1.5}.ob-callout-icon{font-size:1rem;line-height:1}.ob-callout-body{font-size:.88rem;line-height:1.75;opacity:.9}.ob-callout-body p{margin:.3rem 0}.ob-callout-body p:first-child{margin-top:0}.ob-callout-body p:last-child{margin-bottom:0}</style><div class="ob-callout" style="--oc-color:#4a8ef0;--oc-bg:rgba(74,142,240,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">📝</span><strong>这篇解决什么</strong></div><div class="ob-callout-body">Chrome 和 Edge 两边各存各的书签，改一边另一边不知道。<br>目标：<strong>只维护一份书签，两个浏览器自动一致</strong>，并且这份书签还能被博客读到。</div></div><h1 id="用-Floccus-同步两个浏览器书签"><a href="#用-Floccus-同步两个浏览器书签" class="headerlink" title="用 Floccus 同步两个浏览器书签"></a>用 Floccus 同步两个浏览器书签</h1><h2 id="🎯-一句话思路"><a href="#🎯-一句话思路" class="headerlink" title="🎯 一句话思路"></a>🎯 一句话思路</h2><p>找一个”中间人”存书签，两个浏览器都跟它对齐——这个中间人是 <strong>Floccus 扩展 + 私有 Git 仓库</strong>。</p><p><img src="/img/post/flow-bookmarks-sync.svg"></p><p>Git 仓库里存的是一个 <code>bookmarks.xbel</code> 文件，本质是 XML。谁改了书签就更新这份文件，另一个浏览器拉下来对齐。</p><h2 id="🔧-第一步：准备-Git-仓库"><a href="#🔧-第一步：准备-Git-仓库" class="headerlink" title="🔧 第一步：准备 Git 仓库"></a>🔧 第一步：准备 Git 仓库</h2><p>在 GitHub 上建一个<strong>私有仓库</strong> <code>bm-sync</code>，里面放一个 <code>bookmarks.xbel</code> 文件。</p><div class="ob-callout" style="--oc-color:#e0a020;--oc-bg:rgba(224,160,32,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">⚠️</span><strong>必须私有</strong></div><div class="ob-callout-body">书签里可能有内网地址，仓库一旦公开就会泄露。</div></div><p>再生成一个只授权这个仓库的访问令牌（token），Floccus 靠它读写仓库。</p><h2 id="⚙️-第二步：装扩展并配置"><a href="#⚙️-第二步：装扩展并配置" class="headerlink" title="⚙️ 第二步：装扩展并配置"></a>⚙️ 第二步：装扩展并配置</h2><p>Chrome 和 Edge 都装 Floccus，各建一个同步账号，填同样的仓库地址：</p><table><thead><tr><th align="left">配置项</th><th align="left">值</th></tr></thead><tbody><tr><td align="left">类型</td><td align="left">Git</td></tr><tr><td align="left">仓库地址</td><td align="left">私有仓库的 git 地址</td></tr><tr><td align="left">分支</td><td align="left">main</td></tr><tr><td align="left">同步文件</td><td align="left">bookmarks.xbel</td></tr><tr><td align="left">本地根目录</td><td align="left">书签栏</td></tr><tr><td align="left">同步策略</td><td align="left">合并（双向）</td></tr><tr><td align="left">同步间隔</td><td align="left">按需，如每 15 分钟或一天</td></tr></tbody></table><h2 id="🧹-第三步：让两边结构一致"><a href="#🧹-第三步：让两边结构一致" class="headerlink" title="🧹 第三步：让两边结构一致"></a>🧹 第三步：让两边结构一致</h2><p>踩过的坑：Chrome 已是新结构，Edge 还是旧结构。直接同步会让旧结构覆盖新的。</p><p>做法：<strong>先清空 Edge 的书签，再从仓库拉取一份最新的</strong>。Floccus 的”拉取”按钮就是”用服务器上的覆盖本地”。</p><p><img src="/img/post/flow-edge-align.svg"></p><h2 id="🛡️-一个重要的保护开关"><a href="#🛡️-一个重要的保护开关" class="headerlink" title="🛡️ 一个重要的保护开关"></a>🛡️ 一个重要的保护开关</h2><p>Floccus 有个”安全保护”（Failsafe）：单次增删超过 20% 会拒绝执行。</p><div class="ob-callout" style="--oc-color:#2fa36b;--oc-bg:rgba(47,163,107,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">💡</span><strong>大换血时怎么办</strong></div><div class="ob-callout-body">同步前<strong>临时关掉</strong> Failsafe，同步成功后<strong>立刻开回</strong>。<br>平时开着防误删，大规模调整时关掉才放行。</div></div><h2 id="🗑️-删除会同步吗"><a href="#🗑️-删除会同步吗" class="headerlink" title="🗑️ 删除会同步吗"></a>🗑️ 删除会同步吗</h2><p>会。Floccus 是双向合并，不是整份覆盖：</p><table><thead><tr><th align="left">操作</th><th align="left">结果</th></tr></thead><tbody><tr><td align="left">Chrome 加一条</td><td align="left">Edge 跟着加</td></tr><tr><td align="left">Chrome 删一条</td><td align="left">Edge 跟着删</td></tr><tr><td align="left">两边各加一条</td><td align="left">两条都保留</td></tr></tbody></table><p>它靠”上次同步的映射表”判断新增和删除，所以不会出现”一边加了另一边把它删了”。</p><hr><p>到这里，两个浏览器的书签已经自动一致，并沉淀在 Git 仓库里。下一步是把这份书签接到博客上。</p>]]></content>
+    
+    
+    <categories>
+      
+      <category>自动化</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>书签</tag>
+      
+      <tag>floccus</tag>
+      
+      <tag>chrome</tag>
+      
+      <tag>edge</tag>
+      
+      <tag>git</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>用 OpenList 挂载阿里云盘</title>
+    <link href="/2026/12/12/%E7%94%A8OpenList%E6%8C%82%E8%BD%BD%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98/"/>
+    <url>/2026/12/12/%E7%94%A8OpenList%E6%8C%82%E8%BD%BD%E9%98%BF%E9%87%8C%E4%BA%91%E7%9B%98/</url>
+    
+    <content type="html"><![CDATA[<style>/* ob-callout-style */.ob-callout{margin:1.2rem 0;padding:.85rem 1rem;border-left:3px solid var(--oc-color);border-radius:0 10px 10px 0;background:var(--oc-bg);box-shadow:0 2px 8px rgba(0,0,0,.05)}.ob-callout-title{display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem;color:var(--oc-color);font-size:.92rem;font-weight:600;line-height:1.5}.ob-callout-icon{font-size:1rem;line-height:1}.ob-callout-body{font-size:.88rem;line-height:1.75;opacity:.9}.ob-callout-body p{margin:.3rem 0}.ob-callout-body p:first-child{margin-top:0}.ob-callout-body p:last-child{margin-bottom:0}</style><div class="ob-callout" style="--oc-color:#4a8ef0;--oc-bg:rgba(74,142,240,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">📝</span><strong>这篇解决什么</strong></div><div class="ob-callout-body">用 OpenList 把阿里云盘挂进一个统一的网页界面，文件、目录都在这里看和管理。<br>这篇<strong>只写两件事</strong>：装好 OpenList，把阿里云盘挂进去。</div></div><h1 id="用-OpenList-挂载阿里云盘"><a href="#用-OpenList-挂载阿里云盘" class="headerlink" title="用 OpenList 挂载阿里云盘"></a>用 OpenList 挂载阿里云盘</h1><h2 id="🧩-先认清三个东西"><a href="#🧩-先认清三个东西" class="headerlink" title="🧩 先认清三个东西"></a>🧩 先认清三个东西</h2><table><thead><tr><th align="left">名称</th><th align="left">是什么</th></tr></thead><tbody><tr><td align="left">OpenList</td><td align="left">免费开源的网盘聚合程序，Alist 的社区分叉</td></tr><tr><td align="left">api.oplist.org</td><td align="left">OpenList 官方取令牌站，扫码换 refresh_token</td></tr><tr><td align="left">refresh_token</td><td align="left">阿里云盘访问凭证，等同于账号密码</td></tr></tbody></table><h2 id="🔄-整体流程"><a href="#🔄-整体流程" class="headerlink" title="🔄 整体流程"></a>🔄 整体流程</h2><p><img src="/img/post/flow-openlist-aliyun.svg"></p><h2 id="📝-第一步：启动-OpenList"><a href="#📝-第一步：启动-OpenList" class="headerlink" title="📝 第一步：启动 OpenList"></a>📝 第一步：启动 OpenList</h2><p>下载 <code>openlist-windows-amd64.zip</code>，解压到一个普通目录（例如 <code>D:\openlist</code>）。</p><p>在文件夹地址栏输入 <code>cmd</code> 回车，执行一条命令启动服务：</p><figure class="highlight cmd"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs cmd">openlist.exe server<br></code></pre></td></tr></table></figure><p>看到 <code>start HTTP server @ 0.0.0.0:5244</code> 就成了。浏览器打开 <code>http://127.0.0.1:5244</code>，首次访问会自动跳到初始化页。</p><div class="ob-callout" style="--oc-color:#d0486a;--oc-bg:rgba(208,72,106,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">❗</span><strong>密码在网页里设</strong></div><div class="ob-callout-body">这个版本首次启动要在网页初始化页设管理员账号，填 Admin username（<code>admin</code>）、密码、确认密码，点 Initialize，完成后登录。<br>不要用命令行的 <code>admin set</code>，这个版本没有预先创建 admin 账号，该命令不会生效。</div></div><div class="ob-callout" style="--oc-color:#2fa36b;--oc-bg:rgba(47,163,107,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">💡</span><strong>关于命令行</strong></div><div class="ob-callout-body">原生版没有托盘图标，但启动后浏览器里就是完整的图形管理界面，加网盘、看文件、改设置全都在网页里点。命令行只在启动那一刻用到。</div></div><h2 id="🔑-第二步：扫码拿-Refresh-Token"><a href="#🔑-第二步：扫码拿-Refresh-Token" class="headerlink" title="🔑 第二步：扫码拿 Refresh Token"></a>🔑 第二步：扫码拿 Refresh Token</h2><p>打开 <code>https://api.oplist.org</code>，下拉框选 <strong>「阿里云盘 - 扫码登录 (OAuth App)」</strong>，勾选「使用 OpenList 提供的参数」，Client ID 和 App Secret 都留空，点「获取 Token」。手机阿里云盘 App 扫码授权后，复制页面显示的 <strong>Refresh Token</strong>。</p><div class="ob-callout" style="--oc-color:#2fa36b;--oc-bg:rgba(47,163,107,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">💡</span><strong>两点提醒</strong></div><div class="ob-callout-body"></p><ul><li>个人开发者申请已于 2025-07-01 关闭，不用去开发者后台建应用，直接用 OpenList 提供的参数扫码即可。</li><li>认准拿到的 token 是 <code>eyJ</code> 开头的 JWT 三段式（点号分隔）。</li></ul></blockquote><h2 id="➕-第三步：在-OpenList-里添加"><a href="#➕-第三步：在-OpenList-里添加" class="headerlink" title="➕ 第三步：在 OpenList 里添加"></a>➕ 第三步：在 OpenList 里添加</h2><p>管理界面 → 存储 → 添加 → 驱动选「阿里云盘（Oauth2）」。字段这样填：</p><table><thead><tr><th align="left">字段</th><th align="left">填什么</th></tr></thead><tbody><tr><td align="left">挂载路径</td><td align="left"><code>/Aliyun</code></td></tr><tr><td align="left">刷新令牌</td><td align="left">上一步复制的 Refresh Token</td></tr><tr><td align="left">根文件夹 ID</td><td align="left"><code>root</code></td></tr><tr><td align="left">云盘类型</td><td align="left"><code>resource</code>（资源库）</td></tr><tr><td align="left">使用在线 API</td><td align="left">勾选</td></tr><tr><td align="left">API 地址</td><td align="left"><code>https://api.oplist.org/alicloud/renewapi</code></td></tr><tr><td align="left">客户端类型</td><td align="left"><code>default</code>（别动）</td></tr><tr><td align="left">Client ID &#x2F; Secret</td><td align="left">留空</td></tr></tbody></table><blockquote><p>[!warning] 云盘类型决定你看到什么<br>阿里云盘内部有「资源库」和「备份盘」两个区，OpenList 一次只能显示一个。</p><ul><li>选 <code>default</code>：没有达人等级的账号会落到<strong>备份盘</strong>，只能看到备份软件的文件</li><li>选 <code>resource</code>：才是你自己上传的网盘文件</li></ul><p>想两个区都看，要建两条存储、各自用<strong>不同的 token</strong>——两条共用同一枚 token，刷新时会有一条失败。</div></div><h2 id="✅-第四步：验证"><a href="#✅-第四步：验证" class="headerlink" title="✅ 第四步：验证"></a>✅ 第四步：验证</h2><p>回首页点进 <code>/Aliyun</code>，能看到自己的文件和目录，就挂载成功了。</p><p>WebDAV 地址是 <code>http://127.0.0.1:5244/dav</code>，账号密码同 OpenList 登录账号。</p><h2 id="⚠️-必须记住的规矩"><a href="#⚠️-必须记住的规矩" class="headerlink" title="⚠️ 必须记住的规矩"></a>⚠️ 必须记住的规矩</h2><ol><li><strong>token 刷新会轮换</strong>：OpenList 刷新后会拿到新 token 并存回自己那条记录，别把同一枚 token 填到多条存储里</li><li><strong>不要开公网</strong>：只在本机 <code>127.0.0.1</code> 用，别做端口映射</li><li><strong>token 等同账号密码</strong>：只填进本机 OpenList，别贴给任何在线解析站</li><li><strong>别当唯一存储</strong>：第三方接口属灰色用法，重要文件本地再留一份</li></ol><h2 id="🔒-撤销授权"><a href="#🔒-撤销授权" class="headerlink" title="🔒 撤销授权"></a>🔒 撤销授权</h2><p>不再使用时，在阿里云盘 App → 我的 → 右上角设置 → 隐私设置 → 授权管理，撤销对应授权，相关 token 会立即全部失效。</p><hr><div class="ob-callout" style="--oc-color:#8b7bff;--oc-bg:rgba(139,123,255,.10)"><div class="ob-callout-title"><span class="ob-callout-icon">💬</span><strong>一句话</strong></div><div class="ob-callout-body">把安装和挂载两步走稳，后面接别的网盘、用 WebDAV 都是在这个基础上加。</div></div>]]></content>
+    
+    
+    <categories>
+      
+      <category>工具</category>
+      
+      <category>网盘</category>
+      
+    </categories>
+    
+    
+    <tags>
+      
+      <tag>openlist</tag>
+      
+      <tag>阿里云盘</tag>
+      
+      <tag>webdav</tag>
+      
+      <tag>网盘</tag>
+      
+    </tags>
+    
+  </entry>
+  
+  
+  
+  
+</search>

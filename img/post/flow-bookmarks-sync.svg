@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102a52"/>
+      <stop offset="60%" stop-color="#1c4b8f"/>
+      <stop offset="100%" stop-color="#3f8fd6"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5ea8ff"/>
+    </marker>
+  </defs>
+  <rect width="980" height="340" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <path d="M0 85 H980 M0 170 H980 M0 255 H980"/>
+    <path d="M163 0 V340 M326 0 V340 M490 0 V340 M653 0 V340 M816 0 V340"/>
+  </g>
+  <text x="490" y="34" text-anchor="middle" fill="#ffffff" fill-opacity="0.85" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" letter-spacing="1">两个浏览器通过 Git 仓库保持一致</text>
+  <path d="M200,103.0 L250.0,103 L300,103" stroke="#5ea8ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <text x="250.0" y="94" text-anchor="middle" fill="#ffffff" fill-opacity="0.85" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14.5">推送</text>
+  <path d="M200,243.0 L250.0,243 L300,243" stroke="#5ea8ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <text x="250.0" y="234" text-anchor="middle" fill="#ffffff" fill-opacity="0.85" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14.5">推送</text>
+  <path d="M475,173.0 L542.5,158 L610,158" stroke="#5ea8ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <text x="542.5" y="149" text-anchor="middle" fill="#ffffff" fill-opacity="0.85" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14.5">写入 xbel</text>
+  <path d="M610,173.0 L542.5,196 L475,196" stroke="#5ea8ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+  <text x="542.5" y="187" text-anchor="middle" fill="#ffffff" fill-opacity="0.85" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14.5">拉取</text>
+  <g filter="url(#glow)"><rect x="30" y="70" width="170" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="115.0" y="108.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Chrome 书签</text>
+  <g filter="url(#glow)"><rect x="30" y="210" width="170" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="115.0" y="248.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Edge 书签</text>
+  <g filter="url(#glow)"><rect x="300" y="140" width="175" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="387.5" y="178.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Floccus 扩展</text>
+  <g filter="url(#glow)"><rect x="610" y="140" width="190" height="66" rx="10" fill="#ffffff" fill-opacity="0.10" stroke="#5ea8ff" stroke-width="2.2"/><ellipse cx="705.0" cy="149" rx="95.0" ry="9" fill="#ffffff" fill-opacity="0.13" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="705.0" y="178.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">私有 Git 仓库</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a1a5e"/>
+      <stop offset="60%" stop-color="#4a2d9c"/>
+      <stop offset="100%" stop-color="#8a5fd6"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b388ff"/>
+    </marker>
+  </defs>
+  <rect width="980" height="340" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <path d="M0 85 H980 M0 170 H980 M0 255 H980"/>
+    <path d="M163 0 V340 M326 0 V340 M490 0 V340 M653 0 V340 M816 0 V340"/>
+  </g>
+  <text x="490" y="34" text-anchor="middle" fill="#ffffff" fill-opacity="0.85" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" letter-spacing="1">每天凌晨自动构建发布</text>
+  <path d="M165,170.0 L195,170.0" stroke="#b388ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M335,170.0 L365,170.0" stroke="#b388ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M505,170.0 L535,170.0" stroke="#b388ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M685,170.0 L715,170.0" stroke="#b388ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <g filter="url(#glow)"><rect x="25" y="137" width="140" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#b388ff" stroke-width="2.2"/></g>
+  <text x="95.0" y="175.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">每天 01:00</text>
+  <g filter="url(#glow)"><rect x="195" y="137" width="140" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#b388ff" stroke-width="2.2"/></g>
+  <text x="265.0" y="175.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">拉博客源码</text>
+  <g filter="url(#glow)"><rect x="365" y="137" width="140" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#b388ff" stroke-width="2.2"/></g>
+  <text x="435.0" y="175.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">装依赖</text>
+  <g filter="url(#glow)"><rect x="535" y="137" width="150" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#b388ff" stroke-width="2.2"/></g>
+  <text x="610.0" y="175.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">拉最新书签</text>
+  <g filter="url(#glow)"><rect x="715" y="137" width="240" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#b388ff" stroke-width="2.2"/></g>
+  <text x="835.0" y="175.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">构建并发布到 Pages</text>
+</svg>
