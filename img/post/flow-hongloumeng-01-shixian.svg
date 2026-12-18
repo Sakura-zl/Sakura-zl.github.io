@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101a2e"/>
+      <stop offset="100%" stop-color="#2a1524"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2c48"/>
+      <stop offset="100%" stop-color="#152034"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#f3d3a0"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="340" rx="18" fill="url(#bg)"/>
+  <g opacity="0.06" stroke="#ffffff" stroke-width="1">
+    <path d="M0 60 H980 M0 120 H980 M0 180 H980 M0 240 H980 M0 300 H980"/>
+    <path d="M140 0 V340 M280 0 V340 M420 0 V340 M560 0 V340 M700 0 V340 M840 0 V340"/>
+  </g>
+
+  <text x="490" y="44" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">甄士隐这一年：从「神仙一流人品」到街前听歌</text>
+
+  <!-- 五步时间线 -->
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <!-- 1 -->
+    <rect x="30" y="92" width="164" height="122" rx="14" fill="url(#card)" stroke="#f3d3a0" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="112" y="121" text-anchor="middle" fill="#f3d3a0" font-size="15" font-weight="700">① 元宵节</text>
+    <text x="112" y="153" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">失英莲</text>
+    <text x="112" y="180" text-anchor="middle" fill="#c6d3e6" font-size="13">霍启走开片刻</text>
+    <text x="112" y="199" text-anchor="middle" fill="#c6d3e6" font-size="13">孩子再没找回来</text>
+
+    <!-- 2 -->
+    <rect x="222" y="92" width="164" height="122" rx="14" fill="url(#card)" stroke="#ff9f7a" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="304" y="121" text-anchor="middle" fill="#ffb38f" font-size="15" font-weight="700">② 三月十五</text>
+    <text x="304" y="153" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">葫芦庙大火</text>
+    <text x="304" y="180" text-anchor="middle" fill="#c6d3e6" font-size="13">炸供引得油锅起火</text>
+    <text x="304" y="199" text-anchor="middle" fill="#c6d3e6" font-size="13">甄家烧成瓦砾场</text>
+
+    <!-- 3 -->
+    <rect x="414" y="92" width="164" height="122" rx="14" fill="url(#card)" stroke="#8fb8e8" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="496" y="121" text-anchor="middle" fill="#a9cbf2" font-size="15" font-weight="700">③ 折卖田庄</text>
+    <text x="496" y="153" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">去投岳丈</text>
+    <text x="496" y="180" text-anchor="middle" fill="#c6d3e6" font-size="13">水旱不收，盗贼蜂起</text>
+    <text x="496" y="199" text-anchor="middle" fill="#c6d3e6" font-size="13">带着妻子与丫鬟投亲</text>
+
+    <!-- 4 -->
+    <rect x="606" y="92" width="164" height="122" rx="14" fill="url(#card)" stroke="#b39ddb" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="688" y="121" text-anchor="middle" fill="#cbb7f0" font-size="15" font-weight="700">④ 封肃半哄半赚</text>
+    <text x="688" y="153" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">薄田朽屋</text>
+    <text x="688" y="180" text-anchor="middle" fill="#c6d3e6" font-size="13">人前说现成话</text>
+    <text x="688" y="199" text-anchor="middle" fill="#c6d3e6" font-size="13">人后又怨他们好吃懒作</text>
+
+    <!-- 5 -->
+    <rect x="798" y="92" width="156" height="122" rx="14" fill="url(#card)" stroke="#9fe0cf" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="876" y="121" text-anchor="middle" fill="#b8ecdd" font-size="15" font-weight="700">⑤ 街前</text>
+    <text x="876" y="153" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">听《好了歌》</text>
+    <text x="876" y="180" text-anchor="middle" fill="#c6d3e6" font-size="13">抢过褡裢背着</text>
+    <text x="876" y="199" text-anchor="middle" fill="#c6d3e6" font-size="13">竟不回家，飘飘而去</text>
+
+    <!-- 箭头 -->
+    <g stroke="#f3d3a0" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.85">
+      <path d="M198 153 H216"/>
+      <path d="M390 153 H408"/>
+      <path d="M582 153 H600"/>
+      <path d="M774 153 H792"/>
+    </g>
+  </g>
+
+  <!-- 底下一句 -->
+  <g filter="url(#glow)">
+    <text x="490" y="278" text-anchor="middle" fill="#f3d3a0" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="600" letter-spacing="1">「乱哄哄你方唱罢我登场，反认他乡是故乡；</text>
+    <text x="490" y="308" text-anchor="middle" fill="#f3d3a0" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="600" letter-spacing="1">甚荒唐，到头来都是为他人作嫁衣裳。」</text>
+  </g>
+</svg>

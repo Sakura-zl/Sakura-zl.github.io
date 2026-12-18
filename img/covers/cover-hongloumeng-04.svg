@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="55%" stop-color="#1b1a30"/>
+      <stop offset="100%" stop-color="#3d1626"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d9b5"/>
+      <stop offset="100%" stop-color="#cbb78d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6e2b3" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f6e2b3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <g fill="#f6e2b3">
+    <circle cx="82" cy="60" r="2" opacity="0.7"/>
+    <circle cx="140" cy="112" r="1.4" opacity="0.5"/>
+    <circle cx="226" cy="48" r="1.8" opacity="0.6"/>
+    <circle cx="720" cy="56" r="1.8" opacity="0.6"/>
+    <circle cx="756" cy="112" r="1.4" opacity="0.5"/>
+    <circle cx="676" cy="82" r="1.2" opacity="0.45"/>
+  </g>
+
+  <circle cx="400" cy="210" r="160" fill="url(#glow)"/>
+
+  <!-- 一张摊开的护官符 -->
+  <g transform="rotate(-4 400 205)">
+    <rect x="300" y="118" width="200" height="180" rx="5" fill="url(#paper)"/>
+    <rect x="300" y="118" width="200" height="180" rx="5" fill="none" stroke="#8a6a3a" stroke-opacity="0.5" stroke-width="2"/>
+    <!-- 符上四行墨迹（示意，不写真名） -->
+    <g stroke="#5a4326" stroke-width="4" stroke-linecap="round" opacity="0.55">
+      <line x1="330" y1="156" x2="470" y2="156"/>
+      <line x1="330" y1="184" x2="450" y2="184"/>
+      <line x1="330" y1="212" x2="470" y2="212"/>
+      <line x1="330" y1="240" x2="430" y2="240"/>
+    </g>
+    <!-- 一枚朱印 -->
+    <g transform="translate(438 250)">
+      <rect x="0" y="0" width="42" height="42" rx="3" fill="none" stroke="#b23a2e" stroke-width="3" opacity="0.8"/>
+      <line x1="10" y1="12" x2="32" y2="12" stroke="#b23a2e" stroke-width="3" opacity="0.8"/>
+      <line x1="10" y1="22" x2="32" y2="22" stroke="#b23a2e" stroke-width="3" opacity="0.8"/>
+      <line x1="10" y1="32" x2="26" y2="32" stroke="#b23a2e" stroke-width="3" opacity="0.8"/>
+    </g>
+  </g>
+
+  <!-- 半垂的墨滴：低了半日头 -->
+  <path d="M400 300 L400 322" stroke="#f6e2b3" stroke-width="2" opacity="0.4"/>
+  <circle cx="400" cy="330" r="5" fill="#f6e2b3" opacity="0.55"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="58" font-weight="800" letter-spacing="4">低了半日头</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第四回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>
