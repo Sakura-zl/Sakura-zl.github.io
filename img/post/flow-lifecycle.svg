@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b2a5e"/>
+      <stop offset="60%" stop-color="#3b2d7a"/>
+      <stop offset="100%" stop-color="#7b3fa8"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a78bfa"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="340" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <path d="M0 85 H980 M0 170 H980 M0 255 H980"/>
+    <path d="M150 0 V340 M300 0 V340 M450 0 V340 M600 0 V340 M750 0 V340"/>
+  </g>
+
+  <text x="490" y="34" text-anchor="middle" fill="#ffffff" fill-opacity="0.85"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" letter-spacing="1">整套系统完整生命周期</text>
+
+  <!-- 连线 -->
+  <path d="M200,104 L250,142" stroke="#a78bfa" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M200,184 L250,142" stroke="#a78bfa" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M425,142 L475,142" stroke="#a78bfa" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M655,142 L710,142" stroke="#a78bfa" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M200,272 L250,272" stroke="#a78bfa" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M425,272 L475,272" stroke="#a78bfa" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M655,272 L710,272" stroke="#a78bfa" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M780,184 L600,240" stroke="#a78bfa" stroke-width="2.4" fill="none" marker-end="url(#arrow)" stroke-dasharray="7 5"/>
+  <text x="700" y="216" text-anchor="middle" fill="#ffffff" fill-opacity="0.8" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14.5">汇合</text>
+
+  <!-- 第一列：浏览器 -->
+  <g filter="url(#glow)"><rect x="25" y="72" width="187" height="64" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#a78bfa" stroke-width="2.2"/></g>
+  <text x="112" y="110" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Chrome 收藏</text>
+
+  <g filter="url(#glow)"><rect x="25" y="152" width="187" height="64" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#a78bfa" stroke-width="2.2"/></g>
+  <text x="112" y="190" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Edge 收藏</text>
+
+  <!-- 第二列：Floccus -->
+  <g filter="url(#glow)"><rect x="250" y="100" width="187" height="84" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#a78bfa" stroke-width="2.2"/></g>
+  <text x="337" y="138" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Floccus</text>
+  <text x="337" y="158" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">双向同步</text>
+
+  <!-- 第三列：书签仓库（圆柱） -->
+  <g filter="url(#glow)">
+    <rect x="475" y="100" width="192" height="84" rx="10" fill="#ffffff" fill-opacity="0.10" stroke="#a78bfa" stroke-width="2.2"/>
+    <ellipse cx="565" cy="109" rx="90" ry="9" fill="#ffffff" fill-opacity="0.13" stroke="#a78bfa" stroke-width="2.2"/>
+  </g>
+  <text x="565" y="136" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">bm-sync 仓库</text>
+  <text x="565" y="158" text-anchor="middle" fill="#ffffff" fill-opacity="0.9" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14.5">bookmarks.xbel</text>
+
+  <!-- 第四列：生成器 -->
+  <g filter="url(#glow)"><rect x="710" y="100" width="187" height="84" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#a78bfa" stroke-width="2.2"/></g>
+  <text x="797" y="148" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">书签页生成器</text>
+
+  <!-- 第二行第一列：Obsidian -->
+  <g filter="url(#glow)"><rect x="25" y="240" width="187" height="64" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#a78bfa" stroke-width="2.2"/></g>
+  <text x="112" y="278" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Obsidian 写</text>
+
+  <!-- 第二行第二列：镜像脚本 -->
+  <g filter="url(#glow)"><rect x="250" y="240" width="187" height="64" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#a78bfa" stroke-width="2.2"/></g>
+  <text x="337" y="278" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">镜像脚本 09:00</text>
+
+  <!-- 第二行第三列：博客仓库（圆柱） -->
+  <g filter="url(#glow)">
+    <rect x="475" y="240" width="192" height="64" rx="10" fill="#ffffff" fill-opacity="0.10" stroke="#a78bfa" stroke-width="2.2"/>
+    <ellipse cx="565" cy="249" rx="90" ry="9" fill="#ffffff" fill-opacity="0.13" stroke="#a78bfa" stroke-width="2.2"/>
+  </g>
+  <text x="565" y="278" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">hexo-sakura</text>
+
+  <!-- 第二行第四列：Actions -->
+  <g filter="url(#glow)"><rect x="710" y="240" width="187" height="64" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#a78bfa" stroke-width="2.2"/></g>
+  <text x="797" y="278" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Actions 构建</text>
+</svg>

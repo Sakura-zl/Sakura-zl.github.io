@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131a24"/>
+      <stop offset="55%" stop-color="#1b2430"/>
+      <stop offset="100%" stop-color="#2a211c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="34%" r="55%">
+      <stop offset="0%" stop-color="#e8b978" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#e8b978" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1016" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b1016" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c99a5e"/>
+      <stop offset="50%" stop-color="#6f4d2c"/>
+      <stop offset="100%" stop-color="#d9ab6e"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a2c2b"/>
+      <stop offset="100%" stop-color="#1a161b"/>
+    </linearGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c262b"/>
+      <stop offset="100%" stop-color="#101318"/>
+    </linearGradient>
+    <radialGradient id="cold" cx="50%" cy="42%" r="58%">
+      <stop offset="0%" stop-color="#8fb8b6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8fb8b6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6a94a" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#f6a94a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a87642"/>
+      <stop offset="100%" stop-color="#5a3b23"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="198" r="240" fill="url(#glow)"/>
+
+  <!-- 穿堂与巷道：两侧高墙向深处收拢，冷风从门缝穿过 -->
+  <g>
+    <path d="M0 70 L246 158 L246 344 L0 386 Z" fill="#202731" opacity="0.9"/>
+    <path d="M800 70 L554 158 L554 344 L800 386 Z" fill="#1e242c" opacity="0.9"/>
+    <path d="M246 158 L554 158 L554 344 L246 344 Z" fill="#141a22"/>
+    <g stroke="#c79a63" stroke-opacity="0.22" stroke-width="1.4" fill="none">
+      <path d="M0 70 L246 158 M800 70 L554 158"/>
+      <path d="M0 386 L246 344 M800 386 L554 344"/>
+      <path d="M246 158 L246 344 M554 158 L554 344"/>
+      <path d="M92 116 L92 366 M708 116 L708 366"/>
+      <path d="M170 143 L170 355 M630 143 L630 355"/>
+    </g>
+    <!-- 穿堂门框与门闩，东门已倒关 -->
+    <path d="M296 178 L504 178 L504 330 L296 330 Z" fill="#10151b" stroke="#c79a63" stroke-opacity="0.32" stroke-width="1.6"/>
+    <path d="M296 178 L504 330 M504 178 L296 330" stroke="#c79a63" stroke-opacity="0.09" stroke-width="1"/>
+    <path d="M282 254 L518 254" stroke="#c79a63" stroke-opacity="0.42" stroke-width="3"/>
+    <rect x="276" y="248" width="12" height="12" fill="#8a5c34"/>
+    <rect x="512" y="248" width="12" height="12" fill="#8a5c34"/>
+    <!-- 朔风过门 -->
+    <g fill="none" stroke="#8fb8b6" stroke-linecap="round" opacity="0.34">
+      <path d="M52 286 Q170 272 286 288 T520 288" stroke-width="2"/>
+      <path d="M74 314 Q190 300 300 316 T528 316" stroke-width="1.5"/>
+      <path d="M548 296 Q652 282 760 298" stroke-width="1.6"/>
+    </g>
+  </g>
+
+  <!-- 两侧宫灯 -->
+  <g>
+    <circle cx="152" cy="178" r="44" fill="url(#ember)"/>
+    <line x1="152" y1="88" x2="152" y2="146" stroke="#c79a63" stroke-opacity="0.55" stroke-width="2"/>
+    <ellipse cx="152" cy="176" rx="20" ry="26" fill="#c77c42" stroke="#e7b978" stroke-opacity="0.6" stroke-width="1.3"/>
+    <path d="M142 152 L162 152 M142 200 L162 200" stroke="#e7b978" stroke-opacity="0.55" stroke-width="1.8"/>
+    <line x1="152" y1="202" x2="152" y2="226" stroke="#d98b4a" stroke-opacity="0.7" stroke-width="2"/>
+    <circle cx="648" cy="178" r="44" fill="url(#ember)"/>
+    <line x1="648" y1="88" x2="648" y2="146" stroke="#c79a63" stroke-opacity="0.55" stroke-width="2"/>
+    <ellipse cx="648" cy="176" rx="20" ry="26" fill="#c77c42" stroke="#e7b978" stroke-opacity="0.6" stroke-width="1.3"/>
+    <path d="M638 152 L658 152 M638 200 L658 200" stroke="#e7b978" stroke-opacity="0.55" stroke-width="1.8"/>
+    <line x1="648" y1="202" x2="648" y2="226" stroke="#d98b4a" stroke-opacity="0.7" stroke-width="2"/>
+  </g>
+
+  <!-- 风月宝鉴：正面美人（左）/ 反面骷髅（右），镜把「风月宝鉴」 -->
+  <g transform="translate(400 226)">
+    <ellipse cx="0" cy="138" rx="128" ry="12" fill="#0e0b09" opacity="0.55"/>
+
+    <!-- 左镜：正面，暖金色调，凤姐招手的剪影 -->
+    <g transform="translate(-96 -8) rotate(-10)">
+      <circle cx="0" cy="0" r="84" fill="url(#front)" stroke="url(#frame)" stroke-width="7"/>
+      <circle cx="0" cy="0" r="74" fill="none" stroke="#e8b978" stroke-opacity="0.28" stroke-width="1.4"/>
+      <!-- 美人发髻与侧身轮廓 -->
+      <path d="M-28 -22 C-34 -50 -10 -62 10 -54 C24 -48 28 -34 22 -22 C32 -10 40 10 36 28 C30 50 12 60 -10 60 C-32 60 -44 44 -42 24 C-40 6 -34 -8 -28 -22 Z" fill="#6a4338" opacity="0.55"/>
+      <circle cx="-2" cy="-34" r="16" fill="#d9b48c" opacity="0.9"/>
+      <path d="M-20 -38 C-18 -56 14 -58 18 -38 C12 -48 -10 -50 -20 -38 Z" fill="#2b1f1d"/>
+      <circle cx="-18" cy="-52" r="8" fill="#2b1f1d"/>
+      <circle cx="14" cy="-52" r="8" fill="#2b1f1d"/>
+      <path d="M10 -55 L24 -64 M-18 -55 L-30 -62" stroke="#e8b978" stroke-width="2" stroke-linecap="round"/>
+      <!-- 身体与招手 -->
+      <path d="M-30 -14 C-14 -24 14 -22 28 -8 L38 58 L-38 58 Z" fill="#8a4b3b" opacity="0.82"/>
+      <path d="M24 -6 C40 -14 50 -28 56 -40" fill="none" stroke="#d9b48c" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+      <circle cx="57" cy="-43" r="4.5" fill="#e6c6a0"/>
+      <path d="M-38 58 L38 58" stroke="#e8b978" stroke-opacity="0.5" stroke-width="1.5"/>
+      <text x="0" y="106" text-anchor="middle" fill="#f3d3a0" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" letter-spacing="2" opacity="0.95">正面 · 美人</text>
+    </g>
+
+    <!-- 右镜：反面，青灰色调，骷髅 -->
+    <g transform="translate(96 -8) rotate(10)">
+      <circle cx="0" cy="0" r="84" fill="url(#back)" stroke="url(#frame)" stroke-width="7"/>
+      <circle cx="0" cy="0" r="74" fill="url(#cold)"/>
+      <circle cx="0" cy="0" r="74" fill="none" stroke="#8fb8b6" stroke-opacity="0.35" stroke-width="1.4"/>
+      <!-- 骷髅轮廓 -->
+      <path d="M-30 -20 C-34 -48 -16 -60 0 -60 C16 -60 34 -48 30 -20 C28 -6 22 2 18 8 L14 30 L-14 30 L-18 8 C-22 2 -28 -6 -30 -20 Z" fill="#d8d3c4" opacity="0.86"/>
+      <ellipse cx="-12" cy="-20" rx="9" ry="11" fill="#1c262b"/>
+      <ellipse cx="12" cy="-20" rx="9" ry="11" fill="#1c262b"/>
+      <path d="M0 -6 L-5 2 L5 2 Z" fill="#1c262b"/>
+      <g stroke="#1c262b" stroke-width="2">
+        <path d="M-14 12 L-14 28 M-7 12 L-7 28 M0 12 L0 28 M7 12 L7 28 M14 12 L14 28"/>
+        <path d="M-18 18 L18 18"/>
+      </g>
+      <path d="M-24 36 L24 36 L20 54 L-20 54 Z" fill="#bfb9a8" opacity="0.72"/>
+      <path d="M-12 36 L-12 54 M0 36 L0 54 M12 36 L12 54" stroke="#1c262b" stroke-width="1.8"/>
+      <text x="0" y="106" text-anchor="middle" fill="#b9d6d3" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="17" letter-spacing="2" opacity="0.95">反面 · 骷髅</text>
+    </g>
+
+    <!-- 镜把与「风月宝鉴」錾字 -->
+    <rect x="-12" y="76" width="24" height="52" rx="6" fill="url(#handle)" stroke="#d9ab6e" stroke-opacity="0.55" stroke-width="1.4"/>
+    <circle cx="0" cy="132" r="8" fill="none" stroke="#d9ab6e" stroke-opacity="0.7" stroke-width="2.5"/>
+    <g transform="translate(0 -4)">
+      <rect x="-52" y="-13" width="104" height="26" rx="13" fill="#141a22" fill-opacity="0.88" stroke="#c79a63" stroke-opacity="0.6" stroke-width="1.2"/>
+      <text x="0" y="6" text-anchor="middle" fill="#f3d3a0" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" font-weight="600" letter-spacing="3">风月宝鉴</text>
+    </g>
+  </g>
+
+  <!-- 青色薄雾横过穿堂前 -->
+  <path d="M40 366 Q220 348 400 366 T760 366" fill="none" stroke="#7fb3b0" stroke-opacity="0.2" stroke-width="2"/>
+
+  <!-- 底部压暗，托住标题 -->
+  <rect x="0" y="386" width="800" height="214" fill="url(#fade)"/>
+
+  <!-- 标题 -->
+  <text x="400" y="434" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="46" font-weight="800" letter-spacing="2">千万不可照正面</text>
+  <text x="400" y="480" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第十二回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="504" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="525" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="504" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="525" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="504" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="525" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

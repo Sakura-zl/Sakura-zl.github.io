@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101b2a"/>
+      <stop offset="55%" stop-color="#1e2a33"/>
+      <stop offset="100%" stop-color="#34261d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="52%">
+      <stop offset="0%" stop-color="#f0c070" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f0c070" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff9a4d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff9a4d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1016" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b1016" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="jade" cx="38%" cy="32%" r="75%">
+      <stop offset="0%" stop-color="#eafff3"/>
+      <stop offset="55%" stop-color="#9fd9bd"/>
+      <stop offset="100%" stop-color="#5fae93"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe7a6"/>
+      <stop offset="55%" stop-color="#e2b255"/>
+      <stop offset="100%" stop-color="#a9762c"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0d38a"/>
+      <stop offset="55%" stop-color="#c99a4a"/>
+      <stop offset="100%" stop-color="#7d5a20"/>
+    </linearGradient>
+    <radialGradient id="pot" cx="38%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#b85a42"/>
+      <stop offset="60%" stop-color="#7e3226"/>
+      <stop offset="100%" stop-color="#4a1a13"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="216" r="210" fill="url(#glow)"/>
+
+  <!-- 窗外落雪 -->
+  <g fill="#eaf2fb">
+    <circle cx="62" cy="58" r="2.4" opacity="0.55"/>
+    <circle cx="132" cy="104" r="1.7" opacity="0.40"/>
+    <circle cx="196" cy="46" r="2.1" opacity="0.50"/>
+    <circle cx="52" cy="168" r="1.8" opacity="0.42"/>
+    <circle cx="116" cy="204" r="2.6" opacity="0.46"/>
+    <circle cx="210" cy="170" r="1.6" opacity="0.36"/>
+    <circle cx="404" cy="48" r="1.8" opacity="0.38"/>
+    <circle cx="596" cy="40" r="2.2" opacity="0.46"/>
+    <circle cx="690" cy="62" r="1.8" opacity="0.44"/>
+    <circle cx="748" cy="126" r="2.5" opacity="0.52"/>
+    <circle cx="640" cy="112" r="1.6" opacity="0.36"/>
+    <circle cx="726" cy="210" r="2.0" opacity="0.42"/>
+    <circle cx="772" cy="54" r="1.5" opacity="0.34"/>
+    <circle cx="452" cy="72" r="1.5" opacity="0.32"/>
+    <circle cx="236" cy="250" r="1.8" opacity="0.34"/>
+  </g>
+  <g stroke="#eaf2fb" stroke-width="1.6" stroke-linecap="round" opacity="0.32">
+    <path d="M132 180 l0 8 M128 184 l8 0 M130 182 l4 4 M134 182 l-4 4"/>
+    <path d="M628 190 l0 8 M624 194 l8 0 M626 192 l4 4 M630 192 l-4 4"/>
+    <path d="M250 112 l0 6 M247 115 l6 0"/>
+    <path d="M560 86 l0 6 M557 89 l6 0"/>
+  </g>
+
+  <!-- 红绳：通灵玉与金锁，一左一右 -->
+  <g stroke="#c0443f" stroke-width="3" fill="none" opacity="0.9">
+    <path d="M300 0 L300 100"/>
+    <path d="M500 0 L500 104"/>
+  </g>
+  <!-- 玉的小结 -->
+  <circle cx="300" cy="102" r="6" fill="#c0443f"/>
+  <!-- 通灵玉 -->
+  <g>
+    <ellipse cx="300" cy="158" rx="45" ry="57" fill="url(#jade)" stroke="#e6fff4" stroke-width="2" stroke-opacity="0.85"/>
+    <ellipse cx="285" cy="138" rx="13" ry="22" fill="#ffffff" opacity="0.30" transform="rotate(-14 285 138)"/>
+    <g font-family="SimSun, Microsoft YaHei, serif" font-size="13" fill="#1d5c4a" opacity="0.72" text-anchor="middle">
+      <text x="286" y="136">莫</text><text x="286" y="150">失</text><text x="286" y="164">莫</text><text x="286" y="178">忘</text>
+      <text x="314" y="136">仙</text><text x="314" y="150">寿</text><text x="314" y="164">恒</text><text x="314" y="178">昌</text>
+    </g>
+  </g>
+  <!-- 金锁 -->
+  <g>
+    <circle cx="500" cy="108" r="6" fill="#c0443f"/>
+    <path d="M500 112 C472 108 454 124 460 146 C440 158 446 190 470 196 C482 220 518 220 530 196 C554 190 560 158 540 146 C546 124 528 108 500 112 Z" fill="url(#gold)" stroke="#fff0c4" stroke-width="2" stroke-opacity="0.8"/>
+    <path d="M500 125 C480 122 468 134 472 150 C458 160 464 180 482 184 C492 200 508 200 518 184 C536 180 542 160 528 150 C532 134 520 122 500 125 Z" fill="none" stroke="#8a5f1f" stroke-width="1.4" opacity="0.55"/>
+    <circle cx="500" cy="160" r="9" fill="#7a531a" opacity="0.75"/>
+    <g fill="#8a5f1f" opacity="0.5">
+      <circle cx="486" cy="142" r="2"/><circle cx="514" cy="142" r="2"/>
+      <circle cx="480" cy="176" r="2"/><circle cx="520" cy="176" r="2"/>
+    </g>
+    <ellipse cx="484" cy="132" rx="10" ry="5" fill="#ffffff" opacity="0.35" transform="rotate(-24 484 132)"/>
+  </g>
+
+  <!-- 桌上：红泥酒壶（暖酒）在左，铜手炉在右 -->
+  <g opacity="0.95">
+    <!-- 酒壶的热气 -->
+    <g stroke="#f4e8d2" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.40">
+      <path d="M134 238 q-10 -14 2 -26 q10 -12 0 -24"/>
+      <path d="M152 244 q8 -12 -2 -22 q-8 -10 2 -22"/>
+    </g>
+    <!-- 壶身 -->
+    <path d="M96 310 C96 280 116 270 140 270 C164 270 184 280 184 310 C184 336 164 348 140 348 C116 348 96 336 96 310 Z" fill="url(#pot)"/>
+    <!-- 壶盖 -->
+    <ellipse cx="140" cy="270" rx="22" ry="7" fill="#9a4131" stroke="#d07a5f" stroke-opacity="0.5"/>
+    <circle cx="140" cy="258" r="7" fill="#a8493a"/>
+    <!-- 壶嘴 -->
+    <path d="M180 312 C196 306 204 290 214 262" stroke="#8e3b2d" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <!-- 壶把 -->
+    <path d="M100 296 C74 292 72 330 104 334" stroke="#8e3b2d" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <!-- 壶身光 -->
+    <ellipse cx="122" cy="296" rx="10" ry="18" fill="#ffd9c4" opacity="0.18" transform="rotate(-16 122 296)"/>
+  </g>
+  <g>
+    <circle cx="672" cy="308" r="112" fill="url(#ember)"/>
+    <!-- 炉把 -->
+    <path d="M628 300 Q 672 246 716 300" stroke="#b5893a" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <!-- 炉身 -->
+    <ellipse cx="672" cy="316" rx="54" ry="36" fill="url(#brass)"/>
+    <ellipse cx="672" cy="316" rx="54" ry="36" fill="none" stroke="#ffe9b3" stroke-width="1.6" stroke-opacity="0.55"/>
+    <!-- 炉盖 -->
+    <ellipse cx="672" cy="300" rx="46" ry="20" fill="#e7c470" stroke="#f9e2a4" stroke-width="1.4" stroke-opacity="0.6"/>
+    <!-- 盖上的镂空眼：炭火从里面透出红光 -->
+    <g fill="#ff8a3c" opacity="0.9">
+      <circle cx="654" cy="298" r="3.4"/><circle cx="666" cy="294" r="3.4"/><circle cx="678" cy="294" r="3.4"/><circle cx="690" cy="298" r="3.4"/>
+      <circle cx="660" cy="304" r="3"/><circle cx="672" cy="303" r="3"/><circle cx="684" cy="304" r="3"/>
+    </g>
+    <ellipse cx="646" cy="330" rx="12" ry="6" fill="#fff3cf" opacity="0.28" transform="rotate(-18 646 330)"/>
+  </g>
+
+  <!-- 底部压暗，托住标题 -->
+  <rect x="0" y="366" width="800" height="234" fill="url(#fade)"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="48" font-weight="800" letter-spacing="2">叫人恨又不是</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第八回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

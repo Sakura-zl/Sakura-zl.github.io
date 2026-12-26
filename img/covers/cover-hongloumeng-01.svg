@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="55%" stop-color="#1b1a30"/>
+      <stop offset="100%" stop-color="#3d1626"/>
+    </linearGradient>
+    <linearGradient id="ridgeBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2c46"/>
+      <stop offset="100%" stop-color="#131f33"/>
+    </linearGradient>
+    <linearGradient id="ridgeFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#101a2c"/>
+      <stop offset="100%" stop-color="#0a1220"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b9f1df" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#7fd0c0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#7fd0c0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4fbf2"/>
+      <stop offset="45%" stop-color="#a8dccd"/>
+      <stop offset="100%" stop-color="#4e8f8e"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- 星子 -->
+  <g fill="#f6e2b3">
+    <circle cx="78" cy="64" r="2" opacity="0.7"/>
+    <circle cx="132" cy="118" r="1.4" opacity="0.5"/>
+    <circle cx="212" cy="52" r="1.8" opacity="0.65"/>
+    <circle cx="286" cy="104" r="1.2" opacity="0.45"/>
+    <circle cx="362" cy="42" r="2.2" opacity="0.7"/>
+    <circle cx="448" cy="86" r="1.4" opacity="0.5"/>
+    <circle cx="520" cy="48" r="1.8" opacity="0.6"/>
+    <circle cx="708" cy="52" r="1.6" opacity="0.6"/>
+    <circle cx="748" cy="118" r="2" opacity="0.55"/>
+    <circle cx="702" cy="250" r="1.5" opacity="0.5"/>
+    <circle cx="86" cy="250" r="1.6" opacity="0.45"/>
+    <circle cx="162" cy="196" r="1.2" opacity="0.4"/>
+    <circle cx="480" cy="168" r="1.3" opacity="0.5"/>
+    <circle cx="424" cy="228" r="1.6" opacity="0.4"/>
+  </g>
+
+  <!-- 月 -->
+  <circle cx="628" cy="148" r="92" fill="#f6e2b3" fill-opacity="0.10"/>
+  <circle cx="628" cy="148" r="92" fill="none" stroke="#f6e2b3" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- 远山 -->
+  <path d="M0 352 L70 322 L130 334 L206 300 L262 316 L318 288 L382 318 L452 296 L520 326 L596 304 L668 326 L742 302 L800 318 L800 600 L0 600 Z" fill="url(#ridgeBack)" opacity="0.95"/>
+  <!-- 近山：青埂峰，峰顶偏左 -->
+  <path d="M0 392 L96 372 L176 378 L238 318 L282 286 L330 284 L372 318 L420 350 L492 364 L566 350 L648 372 L732 356 L800 370 L800 600 L0 600 Z" fill="url(#ridgeFront)"/>
+
+  <!-- 峰顶的光和石头 -->
+  <circle cx="304" cy="250" r="96" fill="url(#halo)"/>
+  <g filter="url(#glow)">
+    <path d="M270 282 L262 252 L276 226 L300 214 L328 218 L346 234 L350 260 L336 282 L302 290 Z" fill="url(#jade)" stroke="#e8fff5" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <path d="M286 238 L302 250 L296 270 M318 232 L312 252 L326 264" fill="none" stroke="#3d7f7c" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="330" cy="242" r="2.2" fill="#3d7f7c" opacity="0.6"/>
+
+  <!-- 一颗从石头里飘起来的微光，像「灵性已通」 -->
+  <circle cx="352" cy="204" r="3" fill="#eafff6" opacity="0.9"/>
+  <circle cx="364" cy="188" r="1.8" fill="#eafff6" opacity="0.6"/>
+  <circle cx="373" cy="174" r="1.2" fill="#eafff6" opacity="0.4"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="55" font-weight="800" letter-spacing="3">一块没补天的石头</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="500" letter-spacing="3">读《红楼梦》· 第一回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

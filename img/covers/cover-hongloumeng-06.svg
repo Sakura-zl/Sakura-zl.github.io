@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="55%" stop-color="#241a2c"/>
+      <stop offset="100%" stop-color="#4a1f22"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8d9b5"/>
+      <stop offset="100%" stop-color="#cbb78d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6e2b3" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f6e2b3" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5c1f22"/>
+      <stop offset="100%" stop-color="#2a1218"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <g fill="#f6e2b3">
+    <circle cx="82" cy="60" r="2" opacity="0.7"/>
+    <circle cx="140" cy="112" r="1.4" opacity="0.5"/>
+    <circle cx="700" cy="52" r="1.8" opacity="0.6"/>
+    <circle cx="756" cy="112" r="1.4" opacity="0.5"/>
+  </g>
+
+  <circle cx="400" cy="215" r="165" fill="url(#glow)"/>
+
+  <!-- 荣国府角门：两根门柱 + 一道高门 -->
+  <g>
+    <rect x="248" y="96" width="304" height="216" rx="4" fill="url(#door)" stroke="#8a6a3a" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="272" y="120" width="256" height="192" fill="#1c0f14"/>
+    <!-- 门钉 -->
+    <g fill="#c9a15c" opacity="0.5">
+      <circle cx="300" cy="150" r="4"/><circle cx="300" cy="186" r="4"/><circle cx="300" cy="222" r="4"/>
+      <circle cx="500" cy="150" r="4"/><circle cx="500" cy="186" r="4"/><circle cx="500" cy="222" r="4"/>
+    </g>
+    <rect x="236" y="84" width="26" height="228" fill="#4a3520"/>
+    <rect x="538" y="84" width="26" height="228" fill="#4a3520"/>
+    <rect x="228" y="74" width="44" height="16" rx="3" fill="#5c4326"/>
+    <rect x="528" y="74" width="44" height="16" rx="3" fill="#5c4326"/>
+  </g>
+
+  <!-- 门牌 -->
+  <g transform="rotate(-3 400 112)">
+    <rect x="352" y="98" width="96" height="30" rx="4" fill="url(#paper)" stroke="#8a6a3a" stroke-opacity="0.6" stroke-width="1.5"/>
+    <g stroke="#5a4326" stroke-width="2.5" stroke-linecap="round" opacity="0.5">
+      <line x1="362" y1="112" x2="438" y2="112"/>
+      <line x1="362" y1="121" x2="424" y2="121"/>
+    </g>
+  </g>
+
+  <!-- 墙角：门房指的地方。刘姥姥与板儿缩在墙角 -->
+  <g transform="translate(168 236)">
+    <!-- 板儿（孩子） -->
+    <circle cx="30" cy="30" r="15" fill="#e6cfa8"/>
+    <path d="M18 26 q12 -12 24 0 l-3 -3 q-9 -8 -18 0 z" fill="#3a2a1c"/>
+    <path d="M15 48 q15 -8 30 0 l4 44 h-38 z" fill="#6b5b3f"/>
+    <!-- 刘姥姥（老妇，佝偻） -->
+    <circle cx="74" cy="24" r="14" fill="#ddc49f"/>
+    <path d="M61 21 q13 -12 26 0 l-2 -4 q-11 -8 -22 0 z" fill="#5c5348"/>
+    <path d="M60 42 q14 -8 28 0 l3 50 h-34 z" fill="#7a6b52"/>
+    <path d="M88 46 l14 26" stroke="#ddc49f" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 大门另一侧：门房的靴子与门杖（挡住路的） -->
+  <g opacity="0.85">
+    <rect x="612" y="248" width="18" height="58" rx="4" fill="#241a12"/>
+    <rect x="636" y="248" width="18" height="58" rx="4" fill="#241a12"/>
+    <rect x="676" y="176" width="8" height="132" rx="3" fill="#3a2a1c"/>
+    <circle cx="680" cy="170" r="9" fill="#4a3520"/>
+  </g>
+
+  <!-- 地上的一道门槛阴影：他们要跨过去的那道线 -->
+  <rect x="140" y="312" width="520" height="4" rx="2" fill="#f6e2b3" opacity="0.16"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="54" font-weight="800" letter-spacing="3">侯门深似海</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第六回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

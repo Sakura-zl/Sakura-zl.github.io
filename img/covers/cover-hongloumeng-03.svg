@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="55%" stop-color="#1b1a30"/>
+      <stop offset="100%" stop-color="#3d1626"/>
+    </linearGradient>
+    <linearGradient id="doorlight" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#f3d3a0" stop-opacity="0.90"/>
+      <stop offset="55%" stop-color="#f3d3a0" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#f3d3a0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="doorred" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e2230"/>
+      <stop offset="100%" stop-color="#42141d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6e2b3" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f6e2b3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- 星子 -->
+  <g fill="#f6e2b3">
+    <circle cx="82" cy="60" r="2" opacity="0.7"/>
+    <circle cx="140" cy="112" r="1.4" opacity="0.5"/>
+    <circle cx="226" cy="48" r="1.8" opacity="0.6"/>
+    <circle cx="296" cy="98" r="1.2" opacity="0.45"/>
+    <circle cx="86" cy="196" r="1.5" opacity="0.4"/>
+    <circle cx="180" cy="160" r="1.2" opacity="0.4"/>
+    <circle cx="720" cy="56" r="1.8" opacity="0.6"/>
+    <circle cx="756" cy="112" r="1.4" opacity="0.5"/>
+    <circle cx="676" cy="82" r="1.2" opacity="0.45"/>
+    <circle cx="748" cy="262" r="1.5" opacity="0.45"/>
+  </g>
+
+  <!-- 门里透出来的暖光 -->
+  <circle cx="400" cy="230" r="150" fill="url(#glow)"/>
+
+  <!-- 匾额：荣国府 -->
+  <rect x="322" y="72" width="156" height="44" rx="4" fill="#241a14" stroke="#f3d3a0" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="400" y="103" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" letter-spacing="6">荣国府</text>
+
+  <!-- 门框 -->
+  <rect x="252" y="128" width="296" height="12" fill="#1a130f"/>
+  <rect x="252" y="128" width="12" height="250" fill="#1a130f"/>
+  <rect x="536" y="128" width="12" height="250" fill="#1a130f"/>
+
+  <!-- 两扇朱漆大门，中间留一道缝 -->
+  <path d="M268 140 L392 140 L392 368 L268 368 Z" fill="url(#doorred)"/>
+  <path d="M408 140 L532 140 L532 368 L408 368 Z" fill="url(#doorred)"/>
+
+  <!-- 门缝里透出的一线暖光 -->
+  <rect x="392" y="150" width="16" height="214" fill="url(#doorlight)"/>
+
+  <!-- 门钉（金色门钉，横竖成排） -->
+  <g fill="#f3d3a0" fill-opacity="0.55">
+    <circle cx="300" cy="176" r="5"/><circle cx="332" cy="176" r="5"/><circle cx="364" cy="176" r="5"/>
+    <circle cx="300" cy="212" r="5"/><circle cx="332" cy="212" r="5"/><circle cx="364" cy="212" r="5"/>
+    <circle cx="300" cy="248" r="5"/><circle cx="332" cy="248" r="5"/><circle cx="364" cy="248" r="5"/>
+    <circle cx="300" cy="284" r="5"/><circle cx="332" cy="284" r="5"/><circle cx="364" cy="284" r="5"/>
+    <circle cx="436" cy="176" r="5"/><circle cx="468" cy="176" r="5"/><circle cx="500" cy="176" r="5"/>
+    <circle cx="436" cy="212" r="5"/><circle cx="468" cy="212" r="5"/><circle cx="500" cy="212" r="5"/>
+    <circle cx="436" cy="248" r="5"/><circle cx="468" cy="248" r="5"/><circle cx="500" cy="248" r="5"/>
+    <circle cx="436" cy="284" r="5"/><circle cx="468" cy="284" r="5"/><circle cx="500" cy="284" r="5"/>
+  </g>
+
+  <!-- 门环 -->
+  <circle cx="352" cy="318" r="10" fill="none" stroke="#f3d3a0" stroke-opacity="0.65" stroke-width="2.5"/>
+  <circle cx="448" cy="318" r="10" fill="none" stroke="#f3d3a0" stroke-opacity="0.65" stroke-width="2.5"/>
+
+  <!-- 门槛 -->
+  <rect x="240" y="368" width="320" height="14" rx="3" fill="#241a14"/>
+  <rect x="228" y="382" width="344" height="8" fill="#12100f" opacity="0.7"/>
+
+  <!-- 门前一点微光 -->
+  <ellipse cx="400" cy="384" rx="96" ry="7" fill="#f3d3a0" opacity="0.07"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="800" letter-spacing="3">这个妹妹我曾见过的</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第三回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>
