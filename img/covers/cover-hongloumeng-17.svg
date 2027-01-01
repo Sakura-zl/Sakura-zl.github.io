@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1a18"/>
+      <stop offset="48%" stop-color="#172a26"/>
+      <stop offset="100%" stop-color="#2a1d16"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="50%" cy="40%" r="64%">
+      <stop offset="0%" stop-color="#f0c98a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f0c98a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbe7bb" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#f0c98a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6dfae" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#e8b978" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe7b0" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#f0b566" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#eda85c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1016" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#0b1016" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0b1016" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a67a4b"/>
+      <stop offset="100%" stop-color="#5a3d28"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a4448"/>
+      <stop offset="100%" stop-color="#161e21"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2b27"/>
+      <stop offset="100%" stop-color="#0f1917"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2a2a"/>
+      <stop offset="100%" stop-color="#0e1718"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e5a56"/>
+      <stop offset="100%" stop-color="#0f2523"/>
+    </linearGradient>
+    <linearGradient id="plaque" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2f4a3e"/>
+      <stop offset="100%" stop-color="#16241d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9e6b8"/>
+      <stop offset="100%" stop-color="#c1914c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="240" r="320" fill="url(#warm)"/>
+
+  <!-- 天空：微星与暖日 -->
+  <g fill="#f3d3a0" opacity="0.36">
+    <circle cx="70" cy="54" r="1.4"/><circle cx="150" cy="92" r="1.1"/>
+    <circle cx="250" cy="40" r="1.2"/><circle cx="330" cy="70" r="1.0"/>
+    <circle cx="520" cy="44" r="1.2"/><circle cx="590" cy="86" r="1.0"/>
+    <circle cx="742" cy="130" r="1.2"/><circle cx="640" cy="150" r="1.0"/>
+  </g>
+  <circle cx="644" cy="82" r="70" fill="url(#sunGlow)"/>
+  <circle cx="644" cy="82" r="27" fill="#f7e2b6" opacity="0.92"/>
+
+  <!-- 远山：大主山分出的脉 -->
+  <path d="M0 236 C 60 210 104 176 152 168 C 196 182 228 216 276 226 C 330 236 372 208 424 196 C 470 184 512 210 560 222 C 610 236 660 206 716 190 C 752 180 780 196 800 204 L800 366 L0 366 Z" fill="url(#hillFar)" opacity="0.92"/>
+  <path d="M0 280 C 80 250 150 232 228 240 C 300 248 350 228 430 224 C 510 220 560 244 640 238 C 700 232 760 222 800 226 L800 366 L0 366 Z" fill="#101b1a" opacity="0.85"/>
+
+  <!-- 镜面白石与羊肠小径：曲径通幽 -->
+  <g>
+    <path d="M300 300 C 336 284 372 288 396 276 C 420 264 444 262 470 248 L 500 252 C 470 276 438 280 410 296 C 384 310 352 306 322 316 Z" fill="#24332f" opacity="0.9"/>
+    <path d="M312 300 C 344 288 374 292 398 280 C 424 268 448 264 474 252" fill="none" stroke="#d8c79a" stroke-opacity="0.55" stroke-width="2.2" stroke-dasharray="2 7" stroke-linecap="round"/>
+    <g transform="translate(276 244) rotate(-14)">
+      <path d="M0 26 L8 4 L34 0 L62 8 L70 30 L40 36 L12 34 Z" fill="#e9e2cf" opacity="0.86"/>
+      <path d="M8 4 L12 34 M34 0 L40 36 M0 26 L70 30" fill="none" stroke="#9fb0a6" stroke-opacity="0.45" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- 翠嶂：佳木茏葱，奇花熌灼 -->
+  <g>
+    <circle cx="300" cy="232" r="46" fill="#1d3a2e" opacity="0.92"/>
+    <circle cx="344" cy="212" r="52" fill="#204234" opacity="0.92"/>
+    <circle cx="392" cy="228" r="44" fill="#1b362c" opacity="0.92"/>
+    <circle cx="270" cy="256" r="34" fill="#193228" opacity="0.9"/>
+    <circle cx="426" cy="252" r="34" fill="#193228" opacity="0.9"/>
+    <circle cx="368" cy="196" r="26" fill="#27493a" opacity="0.75"/>
+    <circle cx="316" cy="214" r="18" fill="#2c5341" opacity="0.65"/>
+    <circle cx="404" cy="206" r="16" fill="#2c5341" opacity="0.6"/>
+  </g>
+
+  <!-- 左侧：杏花如喷火蒸霞 -->
+  <g>
+    <path d="M96 330 C 102 290 94 262 78 232 M100 300 C 116 276 132 260 152 246 M98 312 C 78 290 58 278 40 270" fill="none" stroke="#4a3323" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="78" cy="226" r="24" fill="#b85a6e" opacity="0.55"/>
+    <circle cx="118" cy="246" r="20" fill="#c96b7c" opacity="0.55"/>
+    <circle cx="52" cy="262" r="22" fill="#a94f66" opacity="0.55"/>
+    <circle cx="156" cy="244" r="14" fill="#d98894" opacity="0.55"/>
+    <circle cx="94" cy="204" r="12" fill="#e3a2ab" opacity="0.5"/>
+    <g fill="#f6c6cc" opacity="0.7">
+      <circle cx="70" cy="220" r="2"/><circle cx="88" cy="232" r="1.6"/><circle cx="112" cy="238" r="2"/>
+      <circle cx="128" cy="252" r="1.6"/><circle cx="48" cy="254" r="1.8"/><circle cx="150" cy="240" r="1.6"/>
+      <circle cx="96" cy="198" r="1.6"/><circle cx="64" cy="270" r="1.5"/>
+    </g>
+  </g>
+
+  <!-- 右侧：千百竿翠竹 -->
+  <g stroke="#3f6f58" stroke-width="2.4" stroke-linecap="round" opacity="0.9">
+    <path d="M706 340 C 708 300 700 268 692 232"/>
+    <path d="M724 342 C 728 296 734 262 744 226"/>
+    <path d="M744 344 C 744 306 752 276 764 250"/>
+    <path d="M766 346 C 764 310 768 280 780 258"/>
+    <path d="M690 342 C 686 308 680 282 672 262"/>
+  </g>
+  <g stroke="#6fae8a" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M692 232 C 680 218 668 214 656 214 M692 232 C 700 214 714 206 728 204 M744 226 C 734 210 722 204 710 202 M744 226 C 756 212 770 208 782 210"/>
+    <path d="M764 250 C 754 238 742 234 732 234 M764 250 C 776 238 788 236 796 238 M672 262 C 662 252 650 250 640 252 M780 258 C 790 248 796 246 800 246"/>
+  </g>
+  <g fill="#8cc9a3" opacity="0.55">
+    <path d="M672 216 L650 208 L664 224 Z"/><path d="M704 222 L724 200 L712 226 Z"/>
+    <path d="M744 236 L722 232 L740 246 Z"/><path d="M766 268 L790 262 L770 278 Z"/>
+    <path d="M672 280 L646 278 L668 290 Z"/><path d="M770 290 L794 288 L772 300 Z"/>
+  </g>
+
+  <!-- 中景：沁芳亭，压水而成 -->
+  <g>
+    <ellipse cx="400" cy="322" rx="150" ry="22" fill="url(#water)" opacity="0.9"/>
+    <g stroke="#cfe4d6" stroke-opacity="0.22" stroke-width="1.2" fill="none">
+      <path d="M286 322 C 310 318 336 318 360 322 M430 326 C 458 322 488 322 516 326 M310 332 C 336 328 362 328 388 332"/>
+    </g>
+    <path d="M336 322 L344 292 M464 322 L456 292" stroke="url(#wood)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M318 292 L400 262 L482 292 Z" fill="url(#roof)" stroke="#e2b577" stroke-opacity="0.55" stroke-width="1.4"/>
+    <path d="M318 292 C 312 290 308 286 304 282 M482 292 C 488 290 492 286 496 282" fill="none" stroke="#e2b577" stroke-opacity="0.6" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M400 262 L400 250" stroke="#e2b577" stroke-opacity="0.7" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="400" cy="248" r="3.2" fill="#f3d3a0"/>
+    <path d="M352 292 L448 292" stroke="#e2b577" stroke-opacity="0.5" stroke-width="1.4"/>
+    <!-- 匾：灯匾暂题 -->
+    <rect x="378" y="298" width="44" height="15" rx="2" fill="url(#plaque)" stroke="#e8c99a" stroke-opacity="0.7" stroke-width="1.1"/>
+    <path d="M388 305 L412 305" stroke="#f3d3a0" stroke-opacity="0.65" stroke-width="1.8"/>
+  </g>
+
+  <!-- 前景左侧：曲径通幽的园门与山石 -->
+  <g>
+    <path d="M118 336 C 128 300 152 286 176 290 C 196 274 232 280 246 300 C 268 300 282 318 282 336 Z" fill="url(#hill)" stroke="#c79a63" stroke-opacity="0.18" stroke-width="1"/>
+    <path d="M148 336 C 150 314 160 302 176 300 C 192 300 200 314 202 336 Z" fill="#0a1311"/>
+    <path d="M132 336 L162 336 M186 336 L222 336" stroke="#c79a63" stroke-opacity="0.28" stroke-width="1.4"/>
+    <g transform="translate(128 252)">
+      <path d="M-6 28 L0 6 L96 0 L104 26 L48 34 Z" fill="url(#plaque)" stroke="#e8c99a" stroke-opacity="0.62" stroke-width="1.3"/>
+      <path d="M10 20 L86 14" stroke="#f3d3a0" stroke-opacity="0.5" stroke-width="1.6"/>
+      <circle cx="48" cy="2" r="3" fill="#f3d3a0" opacity="0.8"/>
+    </g>
+    <path d="M168 250 C 160 240 144 238 132 242 M168 250 C 176 238 192 236 204 240" fill="none" stroke="#e2b577" stroke-opacity="0.4" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 前景右侧：一带粉垣，数楹修舍 -->
+  <g>
+    <rect x="556" y="296" width="196" height="44" fill="#d9d2bf" opacity="0.14"/>
+    <path d="M556 296 L752 296" stroke="#f3e8cf" stroke-opacity="0.42" stroke-width="1.6"/>
+    <path d="M556 340 L752 340" stroke="#c79a63" stroke-opacity="0.3" stroke-width="1.2"/>
+    <path d="M574 284 L640 262 L706 284 Z" fill="url(#roof)" stroke="#e2b577" stroke-opacity="0.5" stroke-width="1.3"/>
+    <path d="M574 284 C 568 282 564 278 562 274 M706 284 C 712 282 716 278 718 274" fill="none" stroke="#e2b577" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="590" y="284" width="100" height="10" fill="#18211f"/>
+    <rect x="600" y="300" width="14" height="34" fill="url(#wood)" opacity="0.85"/>
+    <rect x="666" y="300" width="14" height="34" fill="url(#wood)" opacity="0.85"/>
+    <rect x="622" y="304" width="36" height="30" fill="#0b1214" stroke="#c79a63" stroke-opacity="0.3" stroke-width="1"/>
+    <!-- 灯：昏黄一点 -->
+    <circle cx="632" cy="316" r="22" fill="url(#lampglow)"/>
+    <ellipse cx="632" cy="316" rx="4.2" ry="6" fill="#ffe3a8" opacity="0.95"/>
+    <!-- 小径与阶 -->
+    <path d="M712 340 L752 340 L760 350 L716 350 Z" fill="#202d2a" opacity="0.9"/>
+    <path d="M600 350 L690 350" stroke="#c79a63" stroke-opacity="0.22" stroke-width="1.2"/>
+  </g>
+
+  <!-- 底部压暗，托住标题 -->
+  <rect x="0" y="366" width="800" height="234" fill="url(#fade)"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="35" font-weight="800" letter-spacing="2">大观园试才题对额，荣国府归省庆元宵</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第十七回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

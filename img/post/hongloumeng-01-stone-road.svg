@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1728"/>
+      <stop offset="60%" stop-color="#17213a"/>
+      <stop offset="100%" stop-color="#2b1828"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b2d48"/>
+      <stop offset="100%" stop-color="#152236"/>
+    </linearGradient>
+    <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4fbf2"/>
+      <stop offset="55%" stop-color="#9bd9ca"/>
+      <stop offset="100%" stop-color="#4e8f8e"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#9fe0cf"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="340" rx="18" fill="url(#bg)"/>
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <path d="M0 60 H980 M0 120 H980 M0 180 H980 M0 240 H980 M0 300 H980"/>
+    <path d="M140 0 V340 M280 0 V340 M420 0 V340 M560 0 V340 M700 0 V340 M840 0 V340"/>
+  </g>
+
+  <text x="490" y="44" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">一块石头的路：从青埂峰到一本书</text>
+
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+    <!-- 节点1 -->
+    <rect x="24" y="98" width="166" height="118" rx="14" fill="url(#card)" stroke="#9fe0cf" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="107" y="128" text-anchor="middle" fill="#b8ecdd" font-size="15" font-weight="700">青埂峰下</text>
+    <text x="107" y="160" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">剩了一块</text>
+    <text x="107" y="187" text-anchor="middle" fill="#c6d3e6" font-size="13">三万六千五百零一块</text>
+    <text x="107" y="205" text-anchor="middle" fill="#c6d3e6" font-size="13">单单它无材入选</text>
+
+    <!-- 节点2 -->
+    <rect x="218" y="98" width="166" height="118" rx="14" fill="url(#card)" stroke="#f3d3a0" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="301" y="128" text-anchor="middle" fill="#f3d3a0" font-size="15" font-weight="700">凡心已炽</text>
+    <text x="301" y="160" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">苦求入红尘</text>
+    <text x="301" y="187" text-anchor="middle" fill="#c6d3e6" font-size="13">僧道说红尘乐事</text>
+    <text x="301" y="205" text-anchor="middle" fill="#c6d3e6" font-size="13">「不能永远依恃」</text>
+
+    <!-- 节点3 -->
+    <rect x="412" y="98" width="166" height="118" rx="14" fill="url(#card)" stroke="#9fe0cf" stroke-opacity="0.55" stroke-width="1.5"/>
+    <ellipse cx="495" cy="128" rx="24" ry="15" fill="url(#jade)" stroke="#eafff6" stroke-width="1.5"/>
+    <text x="495" y="168" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">幻形为玉</text>
+    <text x="495" y="192" text-anchor="middle" fill="#c6d3e6" font-size="13">缩成扇坠大小</text>
+    <text x="495" y="210" text-anchor="middle" fill="#c6d3e6" font-size="13">镌「通灵宝玉」</text>
+
+    <!-- 节点4 -->
+    <rect x="606" y="98" width="166" height="118" rx="14" fill="url(#card)" stroke="#ff9f7a" stroke-opacity="0.5" stroke-width="1.5"/>
+    <text x="689" y="128" text-anchor="middle" fill="#ffb38f" font-size="15" font-weight="700">几世几劫</text>
+    <text x="689" y="160" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">亲历悲欢离合</text>
+    <text x="689" y="187" text-anchor="middle" fill="#c6d3e6" font-size="13">石头把自己看到的</text>
+    <text x="689" y="205" text-anchor="middle" fill="#c6d3e6" font-size="13">写在身上</text>
+
+    <!-- 节点5 -->
+    <rect x="800" y="98" width="156" height="118" rx="14" fill="url(#card)" stroke="#cbb7f0" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="878" y="128" text-anchor="middle" fill="#cbb7f0" font-size="15" font-weight="700">空空道人</text>
+    <text x="878" y="160" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">抄回问世</text>
+    <text x="878" y="187" text-anchor="middle" fill="#c6d3e6" font-size="13">《石头记》→《情僧录》</text>
+    <text x="878" y="205" text-anchor="middle" fill="#c6d3e6" font-size="13">→《红楼梦》→《金陵十二钗》</text>
+
+    <g stroke="#9fe0cf" stroke-width="2" fill="none" marker-end="url(#arrow)" opacity="0.85">
+      <path d="M194 158 H212"/>
+      <path d="M388 158 H406"/>
+      <path d="M582 158 H600"/>
+      <path d="M776 158 H794"/>
+    </g>
+  </g>
+
+  <text x="490" y="266" text-anchor="middle" fill="#f3d3a0" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="19" font-weight="600" letter-spacing="1">「满纸荒唐言，一把辛酸泪！都云作者痴，谁解其中味？」</text>
+  <text x="490" y="300" text-anchor="middle" fill="#9fb3cc" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14">披阅十载，增删五次。 — 《红楼梦》第一回</text>
+</svg>

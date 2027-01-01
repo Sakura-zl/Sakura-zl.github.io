@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111823"/>
+      <stop offset="52%" stop-color="#1d2430"/>
+      <stop offset="100%" stop-color="#2c211b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#e8b978" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e8b978" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6dfae" stop-opacity="0.75"/>
+      <stop offset="70%" stop-color="#e8b978" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e8b978" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ember" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0a353" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#f0a353" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1016" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0b1016" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d5a668"/>
+      <stop offset="50%" stop-color="#7a5430"/>
+      <stop offset="100%" stop-color="#e2b577"/>
+    </linearGradient>
+    <linearGradient id="bamboo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9c7446"/>
+      <stop offset="100%" stop-color="#583e28"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6b432c"/>
+      <stop offset="100%" stop-color="#2b1a12"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="190" r="250" fill="url(#glow)"/>
+
+  <!-- 夜空与残月：托梦 -->
+  <circle cx="626" cy="104" r="62" fill="url(#moon)"/>
+  <circle cx="626" cy="104" r="25" fill="#f5dfb3" opacity="0.88"/>
+  <circle cx="637" cy="97" r="23" fill="#17202c"/>
+  <g fill="#f3d3a0" opacity="0.55">
+    <circle cx="96" cy="86" r="1.6"/><circle cx="183" cy="61" r="1.2"/>
+    <circle cx="292" cy="96" r="1.4"/><circle cx="724" cy="172" r="1.3"/>
+    <circle cx="64" cy="184" r="1.1"/><circle cx="512" cy="54" r="1.5"/>
+  </g>
+
+  <!-- 宁国府檐影、白幡与灵前灯火 -->
+  <g opacity="0.92">
+    <path d="M24 330 L24 198 L154 150 L154 330 Z" fill="#1c232e"/>
+    <path d="M776 330 L776 198 L646 150 L646 330 Z" fill="#1b222c"/>
+    <path d="M4 200 L162 142 L162 154 L4 212 Z" fill="#2d2621" stroke="#c79a63" stroke-opacity="0.32" stroke-width="1.2"/>
+    <path d="M796 200 L638 142 L638 154 L796 212 Z" fill="#2d2621" stroke="#c79a63" stroke-opacity="0.32" stroke-width="1.2"/>
+    <g stroke="#c79a63" stroke-opacity="0.2" stroke-width="1.2" fill="none">
+      <path d="M78 178 L78 330 M118 162 L118 330 M682 162 L682 330 M722 178 L722 330"/>
+      <path d="M24 258 L154 258 M646 258 L776 258"/>
+    </g>
+    <!-- 白幡 -->
+    <g>
+      <line x1="154" y1="150" x2="154" y2="356" stroke="#d7d2c5" stroke-opacity="0.62" stroke-width="1.6"/>
+      <path d="M142 228 L166 228 L162 350 L154 362 L146 350 Z" fill="#ded8c8" opacity="0.55"/>
+      <line x1="646" y1="150" x2="646" y2="356" stroke="#d7d2c5" stroke-opacity="0.62" stroke-width="1.6"/>
+      <path d="M634 228 L658 228 L654 350 L646 362 L638 350 Z" fill="#ded8c8" opacity="0.45"/>
+    </g>
+    <!-- 两盏素灯 -->
+    <circle cx="154" cy="196" r="48" fill="url(#ember)"/>
+    <ellipse cx="154" cy="196" rx="13" ry="19" fill="#d8995a" stroke="#f0c48b" stroke-opacity="0.65" stroke-width="1.2"/>
+    <circle cx="646" cy="196" r="48" fill="url(#ember)"/>
+    <ellipse cx="646" cy="196" rx="13" ry="19" fill="#d8995a" stroke="#f0c48b" stroke-opacity="0.65" stroke-width="1.2"/>
+  </g>
+
+  <!-- 托梦的飘影：秦氏自外走来，衣带向右上淡去 -->
+  <g opacity="0.78">
+    <path d="M376 118 C410 106 458 114 488 138 C462 142 450 158 444 186 C438 214 412 232 386 226 C362 220 352 194 358 168 C362 148 366 128 376 118 Z" fill="#cfd3d2" opacity="0.18"/>
+    <circle cx="404" cy="136" r="12" fill="#f0dec0" opacity="0.82"/>
+    <path d="M392 132 C394 118 414 118 417 132 Z" fill="#24222a"/>
+    <path d="M386 152 C404 144 430 148 446 164 C454 190 446 218 428 238 C404 236 382 218 378 190 Z" fill="#e2ded0" opacity="0.52"/>
+    <path d="M446 164 C474 148 510 130 548 112" fill="none" stroke="#f0dab6" stroke-opacity="0.62" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M430 212 C470 204 514 190 562 172" fill="none" stroke="#f0dab6" stroke-opacity="0.42" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- 中景：抱厦内凤姐案头，五件风俗（竹签与账册） -->
+  <g transform="translate(400 246)">
+    <ellipse cx="0" cy="86" rx="178" ry="12" fill="#0d0b09" opacity="0.55"/>
+    <!-- 案桌 -->
+    <path d="M-166 22 L166 22 L152 76 L-152 76 Z" fill="url(#table)" stroke="#c99a5e" stroke-opacity="0.45" stroke-width="1.4"/>
+    <path d="M-166 22 L166 22" stroke="#e2b577" stroke-opacity="0.6" stroke-width="2.2"/>
+    <!-- 账册与笔 -->
+    <g transform="translate(-84 4) rotate(-6)">
+      <rect x="-42" y="-16" width="84" height="32" rx="2" fill="#e3d6bd" stroke="#a57c4d" stroke-width="1.2"/>
+      <path d="M-42 -4 L42 -4 M-42 5 L42 5 M-30 -12 L-30 12" stroke="#8b6442" stroke-opacity="0.55" stroke-width="1"/>
+    </g>
+    <path d="M22 16 L74 -14" stroke="#d5a668" stroke-width="3" stroke-linecap="round"/>
+    <path d="M74 -14 L82 -19" stroke="#1b1d22" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- 宁国府对牌（左） -->
+    <g transform="translate(-134 -30) rotate(-9)">
+      <rect x="-16" y="-44" width="32" height="88" rx="3" fill="url(#bamboo)" stroke="#e2b577" stroke-opacity="0.7" stroke-width="1.5"/>
+      <path d="M-10 -34 L10 -34 M-10 34 L10 34" stroke="#f3d3a0" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="7" fill="none" stroke="#f3d3a0" stroke-opacity="0.7" stroke-width="1.4"/>
+      <text x="0" y="-54" text-anchor="middle" fill="#f3d3a0" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14" letter-spacing="1">对牌</text>
+    </g>
+
+    <!-- 五支签：人口混杂 / 事无专执 / 滥支冒领 / 苦乐不均 / 家人豪纵 -->
+    <g font-family="Microsoft YaHei, PingFang SC, sans-serif">
+      <g transform="translate(-48 -54) rotate(-5)">
+        <rect x="-13" y="-38" width="26" height="62" rx="2" fill="#e8dcc4" stroke="#a57c4d" stroke-width="1.2"/>
+        <text x="0" y="-14" text-anchor="middle" fill="#38291f" font-size="12" font-weight="600">一</text>
+        <text x="0" y="4" text-anchor="middle" fill="#38291f" font-size="11">人口</text>
+        <text x="0" y="18" text-anchor="middle" fill="#38291f" font-size="11">混杂</text>
+      </g>
+      <g transform="translate(-14 -60) rotate(-2)">
+        <rect x="-13" y="-38" width="26" height="62" rx="2" fill="#e8dcc4" stroke="#a57c4d" stroke-width="1.2"/>
+        <text x="0" y="-14" text-anchor="middle" fill="#38291f" font-size="12" font-weight="600">二</text>
+        <text x="0" y="4" text-anchor="middle" fill="#38291f" font-size="11">事无</text>
+        <text x="0" y="18" text-anchor="middle" fill="#38291f" font-size="11">专执</text>
+      </g>
+      <g transform="translate(20 -60) rotate(2)">
+        <rect x="-13" y="-38" width="26" height="62" rx="2" fill="#e8dcc4" stroke="#a57c4d" stroke-width="1.2"/>
+        <text x="0" y="-14" text-anchor="middle" fill="#38291f" font-size="12" font-weight="600">三</text>
+        <text x="0" y="4" text-anchor="middle" fill="#38291f" font-size="11">滥支</text>
+        <text x="0" y="18" text-anchor="middle" fill="#38291f" font-size="11">冒领</text>
+      </g>
+      <g transform="translate(54 -56) rotate(5)">
+        <rect x="-13" y="-38" width="26" height="62" rx="2" fill="#e8dcc4" stroke="#a57c4d" stroke-width="1.2"/>
+        <text x="0" y="-14" text-anchor="middle" fill="#38291f" font-size="12" font-weight="600">四</text>
+        <text x="0" y="4" text-anchor="middle" fill="#38291f" font-size="11">苦乐</text>
+        <text x="0" y="18" text-anchor="middle" fill="#38291f" font-size="11">不均</text>
+      </g>
+      <g transform="translate(88 -50) rotate(8)">
+        <rect x="-13" y="-38" width="26" height="62" rx="2" fill="#e8dcc4" stroke="#a57c4d" stroke-width="1.2"/>
+        <text x="0" y="-14" text-anchor="middle" fill="#38291f" font-size="12" font-weight="600">五</text>
+        <text x="0" y="4" text-anchor="middle" fill="#38291f" font-size="11">家人</text>
+        <text x="0" y="18" text-anchor="middle" fill="#38291f" font-size="11">豪纵</text>
+      </g>
+    </g>
+    <text x="0" y="98" text-anchor="middle" fill="#f3d3a0" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15" letter-spacing="2" opacity="0.92">祖茔田庄 · 四十九日道场 · 抱厦理政</text>
+  </g>
+
+  <!-- 底部压暗，托住标题 -->
+  <rect x="0" y="366" width="800" height="234" fill="url(#fade)"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="46" font-weight="800" letter-spacing="2">盛筵必散，裙钗可齐家</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第十三回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

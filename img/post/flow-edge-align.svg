@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="340" viewBox="0 0 980 340">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#102a52"/>
+      <stop offset="60%" stop-color="#1c4b8f"/>
+      <stop offset="100%" stop-color="#3f8fd6"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5ea8ff"/>
+    </marker>
+  </defs>
+  <rect width="980" height="340" fill="url(#bg)"/>
+  <g opacity="0.08" stroke="#ffffff" stroke-width="1">
+    <path d="M0 85 H980 M0 170 H980 M0 255 H980"/>
+    <path d="M163 0 V340 M326 0 V340 M490 0 V340 M653 0 V340 M816 0 V340"/>
+  </g>
+  <text x="490" y="34" text-anchor="middle" fill="#ffffff" fill-opacity="0.85" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" letter-spacing="1">让两个浏览器结构一致</text>
+  <path d="M210,170.0 L290,170.0" stroke="#5ea8ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440,170.0 L520,170.0" stroke="#5ea8ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <text x="480.0" y="156.0" text-anchor="middle" fill="#ffffff" fill-opacity="0.9" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="14">不保留</text>
+  <path d="M700,238.0 L760,238.0" stroke="#5ea8ff" stroke-width="2.4" fill="none" marker-end="url(#arrow)"/>
+  <g filter="url(#glow)"><rect x="30" y="137" width="180" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="120.0" y="175.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">Edge 是旧结构</text>
+  <g filter="url(#glow)"><polygon points="365.0,120 440,170.0 365.0,220 290,170.0" fill="#ffffff" fill-opacity="0.12" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="365.0" y="175.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">保留吗</text>
+  <g filter="url(#glow)"><rect x="520" y="70" width="180" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="610.0" y="108.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">清空 Edge 书签</text>
+  <g filter="url(#glow)"><rect x="520" y="205" width="180" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="610.0" y="243.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">点 Floccus 拉取</text>
+  <g filter="url(#glow)"><rect x="760" y="137" width="180" height="66" rx="11" fill="#ffffff" fill-opacity="0.11" stroke="#5ea8ff" stroke-width="2.2"/></g>
+  <text x="850.0" y="175.0" text-anchor="middle" fill="#ffffff" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="15.5" font-weight="600">结构一致</text>
+</svg>

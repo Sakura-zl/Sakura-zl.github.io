@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1720"/>
+      <stop offset="48%" stop-color="#1b2430"/>
+      <stop offset="100%" stop-color="#2a201a"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="50%" cy="40%" r="64%">
+      <stop offset="0%" stop-color="#e8b978" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#e8b978" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6dfae" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#e8b978" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gateGlow" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#eda85c" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#eda85c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7dfae" stop-opacity="0.48"/>
+      <stop offset="56%" stop-color="#eda85c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#eda85c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1016" stop-opacity="0"/>
+      <stop offset="42%" stop-color="#0b1016" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0b1016" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9c7446"/>
+      <stop offset="100%" stop-color="#553b26"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#36404c"/>
+      <stop offset="100%" stop-color="#1a2029"/>
+    </linearGradient>
+    <linearGradient id="edict" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdf5df"/>
+      <stop offset="100%" stop-color="#d9be8b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7e1ae"/>
+      <stop offset="100%" stop-color="#b98a4a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="240" r="320" fill="url(#warm)"/>
+
+  <!-- 夜色与残月 -->
+  <g fill="#f3d3a0" opacity="0.40">
+    <circle cx="82" cy="60" r="1.5"/><circle cx="196" cy="44" r="1.1"/>
+    <circle cx="316" cy="78" r="1.3"/><circle cx="470" cy="50" r="1.1"/>
+    <circle cx="742" cy="40" r="1.2"/><circle cx="56" cy="132" r="1.0"/>
+    <circle cx="392" cy="112" r="1.0"/><circle cx="762" cy="168" r="1.1"/>
+  </g>
+  <circle cx="678" cy="92" r="64" fill="url(#moonGlow)"/>
+  <circle cx="678" cy="92" r="25" fill="#f5dfb3" opacity="0.9"/>
+  <circle cx="689" cy="84" r="23" fill="#121a24"/>
+
+  <!-- 远山薄雾 -->
+  <path d="M0 318 C 90 300 180 312 268 306 C 380 298 470 314 566 306 C 660 298 740 310 800 302 L800 360 L0 360 Z" fill="#0d141c" opacity="0.55"/>
+
+  <!-- 凤藻宫：重檐、宫门与诏书 -->
+  <g>
+    <path d="M96 228 L168 178 L430 178 L502 228 L454 218 L299 212 L144 218 Z" fill="url(#roof)" stroke="#c79a63" stroke-opacity="0.32" stroke-width="1.2"/>
+    <path d="M168 178 L430 178" stroke="#c79a63" stroke-opacity="0.38" stroke-width="1.6"/>
+    <path d="M140 230 L299 198 L458 230 Z" fill="#1b222c" stroke="#c79a63" stroke-opacity="0.22" stroke-width="1.1"/>
+    <circle cx="299" cy="174" r="3.2" fill="#e2b577"/>
+    <rect x="148" y="230" width="302" height="128" fill="#141b25"/>
+    <rect x="228" y="266" width="142" height="92" fill="#0a0f15"/>
+    <ellipse cx="299" cy="312" rx="60" ry="42" fill="url(#gateGlow)"/>
+    <rect x="200" y="230" width="14" height="128" fill="url(#wood)"/>
+    <rect x="384" y="230" width="14" height="128" fill="url(#wood)"/>
+    <rect x="200" y="252" width="198" height="10" fill="#3f2c1e"/>
+    <path d="M200 252 L398 252" stroke="#e2b577" stroke-opacity="0.38" stroke-width="1"/>
+    <rect x="222" y="348" width="154" height="10" rx="2" fill="#2a2119" stroke="#c9a06a" stroke-opacity="0.34" stroke-width="1"/>
+    <rect x="204" y="358" width="190" height="6" fill="#221b16"/>
+    <rect x="188" y="364" width="222" height="5" fill="#1a1512"/>
+    <!-- 匾额 -->
+    <rect x="264" y="232" width="70" height="18" rx="2" fill="#2c2116" stroke="#d7ab6e" stroke-opacity="0.55" stroke-width="1"/>
+    <path d="M276 241 L322 241" stroke="#e8c99a" stroke-opacity="0.55" stroke-width="2"/>
+    <!-- 二六日期的诏书卷轴 -->
+    <g transform="translate(106 296) rotate(-7)">
+      <rect x="-17" y="-48" width="34" height="96" rx="3" fill="url(#edict)" stroke="#e8c99a" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="-21" y="-52" width="42" height="7" rx="3" fill="url(#gold)" stroke="#f3d3a0" stroke-opacity="0.6" stroke-width="1"/>
+      <rect x="-21" y="41" width="42" height="7" rx="3" fill="url(#gold)" stroke="#f3d3a0" stroke-opacity="0.6" stroke-width="1"/>
+      <path d="M-8 -30 L8 -30 M-8 -18 L8 -18 M-8 -6 L8 -6 M-8 6 L8 6 M-8 18 L8 18 M-8 30 L8 30" stroke="#9c7446" stroke-opacity="0.62" stroke-width="1.5"/>
+      <circle cx="0" cy="46" r="5.5" fill="#b8413a" stroke="#f3d3a0" stroke-opacity="0.55" stroke-width="1"/>
+    </g>
+  </g>
+
+  <!-- 秦钟病榻：微弱的灯与渐熄的一息 -->
+  <g>
+    <rect x="548" y="256" width="252" height="102" fill="#171d27"/>
+    <rect x="544" y="246" width="256" height="11" fill="#20262f"/>
+    <path d="M544 246 L800 246" stroke="#c79a63" stroke-opacity="0.24" stroke-width="1.2"/>
+    <path d="M556 257 L800 257" stroke="#0e131b" stroke-opacity="0.6" stroke-width="1"/>
+    <!-- 窗棂 -->
+    <rect x="644" y="272" width="60" height="52" fill="#0c1118" stroke="#8d6f4a" stroke-opacity="0.35" stroke-width="1"/>
+    <path d="M674 272 L674 324 M644 298 L704 298" stroke="#8d6f4a" stroke-opacity="0.28" stroke-width="1"/>
+    <!-- 床头与残灯 -->
+    <rect x="570" y="334" width="112" height="9" rx="2" fill="#3b2b1e"/>
+    <rect x="578" y="320" width="96" height="14" rx="4" fill="#2a2220" stroke="#c79a63" stroke-opacity="0.22" stroke-width="1"/>
+    <ellipse cx="624" cy="316" rx="12" ry="5" fill="#e8dfcb" opacity="0.35"/>
+    <line x1="738" y1="257" x2="738" y2="274" stroke="#8d6f4a" stroke-width="2"/>
+    <rect x="730" y="272" width="16" height="5" rx="1.5" fill="#6b432c"/>
+    <circle cx="738" cy="292" r="48" fill="url(#lampglow)"/>
+    <ellipse cx="738" cy="292" rx="9" ry="13" fill="#e9c184" opacity="0.72" stroke="#f9ecc9" stroke-opacity="0.6" stroke-width="1.2"/>
+    <rect x="730" y="305" width="16" height="5" rx="1.5" fill="#6b432c"/>
+    <line x1="738" y1="310" x2="738" y2="320" stroke="#b9863f" stroke-width="1.8"/>
+    <!-- 墙头瓦 -->
+    <path d="M548 246 l10 -7 l10 7 M584 246 l10 -7 l10 7 M620 246 l10 -7 l10 7 M656 246 l10 -7 l10 7 M692 246 l10 -7 l10 7 M728 246 l10 -7 l10 7 M764 246 l10 -7 l10 7" fill="#232a34" stroke="#c79a63" stroke-opacity="0.18" stroke-width="0.8"/>
+  </g>
+
+  <!-- 阴司提索与一回之间的一缕余气 -->
+  <g opacity="0.42">
+    <path d="M470 300 C 496 288 520 292 542 306" fill="none" stroke="#c9a06a" stroke-width="1.2" stroke-dasharray="4 6"/>
+    <path d="M520 278 L526 292 L514 292 Z" fill="#c9a06a" opacity="0.65"/>
+    <circle cx="536" cy="318" r="3.2" fill="#f3d3a0" opacity="0.7"/>
+  </g>
+
+  <!-- 底部压暗，托住标题 -->
+  <rect x="0" y="366" width="800" height="234" fill="url(#fade)"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="35" font-weight="800" letter-spacing="2">贾元春才选凤藻宫，秦鲸卿夭逝黄泉路</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第十六回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

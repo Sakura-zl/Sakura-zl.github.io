@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1620"/>
+      <stop offset="48%" stop-color="#1b2430"/>
+      <stop offset="100%" stop-color="#2b211a"/>
+    </linearGradient>
+    <radialGradient id="warm" cx="50%" cy="40%" r="64%">
+      <stop offset="0%" stop-color="#e8b978" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e8b978" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lampglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f7dfae" stop-opacity="0.58"/>
+      <stop offset="56%" stop-color="#eda85c" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#eda85c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lampbody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f9e8c2"/>
+      <stop offset="55%" stop-color="#e9c184"/>
+      <stop offset="100%" stop-color="#c48a49"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1016" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#0b1016" stop-opacity="0.86"/>
+      <stop offset="100%" stop-color="#0b1016" stop-opacity="0.97"/>
+    </linearGradient>
+    <linearGradient id="crowd" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf8ee" stop-opacity="0.72"/>
+      <stop offset="70%" stop-color="#c9c1ad" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#8f8774" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="crowd2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2eddf" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#a29a86" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9c7446"/>
+      <stop offset="100%" stop-color="#573d27"/>
+    </linearGradient>
+    <linearGradient id="banner" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fdfaf1" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#e8e0cc" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#cdc4ad" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="bannerglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f3d3a0" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#f3d3a0" stop-opacity="0"/>
+    </radialGradient>
+    <g id="fig">
+      <circle cx="0" cy="-11" r="7"/>
+      <path d="M-11 1 Q0 -8 11 1 L13 30 L-13 30 Z"/>
+    </g>
+    <g id="tent">
+      <path d="M-32 0 L0 -24 L32 0 Z" fill="#1b222c" stroke="#c79a63" stroke-opacity="0.42" stroke-width="1"/>
+      <path d="M-32 0 L32 0" stroke="#c79a63" stroke-opacity="0.34" stroke-width="1"/>
+      <circle cx="0" cy="4" r="15" fill="#eda85c" opacity="0.16"/>
+      <circle cx="0" cy="1" r="2.3" fill="#f0b878" opacity="0.9"/>
+    </g>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="240" r="310" fill="url(#warm)"/>
+
+  <!-- 夜色 -->
+  <g fill="#f3d3a0" opacity="0.42">
+    <circle cx="84" cy="64" r="1.5"/><circle cx="188" cy="46" r="1.1"/>
+    <circle cx="304" cy="82" r="1.3"/><circle cx="452" cy="52" r="1.2"/>
+    <circle cx="726" cy="52" r="1.4"/><circle cx="788" cy="118" r="1.0"/>
+    <circle cx="56" cy="140" r="1.1"/><circle cx="376" cy="116" r="1.0"/>
+  </g>
+
+  <!-- 远处四座路祭彩棚 -->
+  <g opacity="0.92">
+    <g transform="translate(560 176)"><use href="#tent"/></g>
+    <g transform="translate(630 170) scale(0.95)"><use href="#tent"/></g>
+    <g transform="translate(700 164) scale(0.9)"><use href="#tent"/></g>
+    <g transform="translate(766 158) scale(0.85)"><use href="#tent"/></g>
+  </g>
+
+  <!-- 送殡的白潮：从右上压下来 -->
+  <g>
+    <path d="M800 240 C 704 266 604 294 500 316 C 396 336 282 346 162 350 L0 354 L0 374 L800 374 Z" fill="url(#crowd2)"/>
+    <path d="M800 258 C 706 284 606 312 502 334 C 398 352 284 360 164 364 L0 368 L0 388 L800 388 Z" fill="url(#crowd)"/>
+    <!-- 远处一排人 -->
+    <g fill="#efe9db" opacity="0.34">
+      <g transform="translate(742 282) scale(0.5)"><use href="#fig"/></g>
+      <g transform="translate(680 288) scale(0.53)"><use href="#fig"/></g>
+      <g transform="translate(638 297) scale(0.56)"><use href="#fig"/></g>
+      <g transform="translate(596 306) scale(0.59)"><use href="#fig"/></g>
+      <g transform="translate(554 314) scale(0.62)"><use href="#fig"/></g>
+      <g transform="translate(512 322) scale(0.65)"><use href="#fig"/></g>
+      <g transform="translate(470 330) scale(0.68)"><use href="#fig"/></g>
+      <g transform="translate(428 337) scale(0.71)"><use href="#fig"/></g>
+      <g transform="translate(386 343) scale(0.74)"><use href="#fig"/></g>
+      <g transform="translate(344 349) scale(0.77)"><use href="#fig"/></g>
+      <g transform="translate(302 354) scale(0.8)"><use href="#fig"/></g>
+      <g transform="translate(260 358) scale(0.83)"><use href="#fig"/></g>
+    </g>
+    <!-- 近处一排人：更大、更密 -->
+    <g fill="#fbf8ee" opacity="0.6">
+      <g transform="translate(762 288) scale(0.66)"><use href="#fig"/></g>
+      <g transform="translate(718 299) scale(0.7)"><use href="#fig"/></g>
+      <g transform="translate(674 310) scale(0.74)"><use href="#fig"/></g>
+      <g transform="translate(630 321) scale(0.78)"><use href="#fig"/></g>
+      <g transform="translate(586 331) scale(0.82)"><use href="#fig"/></g>
+      <g transform="translate(542 340) scale(0.86)"><use href="#fig"/></g>
+      <g transform="translate(498 348) scale(0.9)"><use href="#fig"/></g>
+      <g transform="translate(454 355) scale(0.94)"><use href="#fig"/></g>
+      <g transform="translate(410 361) scale(0.96)"><use href="#fig"/></g>
+      <g transform="translate(366 365) scale(0.98)"><use href="#fig"/></g>
+      <g transform="translate(322 368) scale(1)"><use href="#fig"/></g>
+      <g transform="translate(278 370) scale(1.02)"><use href="#fig"/></g>
+    </g>
+    <!-- 几杆小幡 -->
+    <g stroke="#efe9db" stroke-width="1.5" opacity="0.45">
+      <path d="M592 304 L592 356 M688 278 L688 338"/>
+    </g>
+    <g fill="#f7f3e8" opacity="0.48">
+      <path d="M587 308 L597 308 L595 332 L592 338 L589 332 Z"/>
+      <path d="M683 282 L693 282 L691 304 L688 310 L685 304 Z"/>
+    </g>
+    <!-- 纸灰与香火 -->
+    <g fill="#f3d3a0" opacity="0.3">
+      <circle cx="524" cy="268" r="1.4"/><circle cx="566" cy="244" r="1.1"/>
+      <circle cx="486" cy="300" r="1.2"/><circle cx="610" cy="236" r="1.0"/>
+      <circle cx="452" cy="318" r="1.3"/>
+    </g>
+  </g>
+
+  <!-- 铭旌：一杆白幡立在队前 -->
+  <g>
+    <circle cx="370" cy="230" r="96" fill="url(#bannerglow)"/>
+    <line x1="370" y1="142" x2="370" y2="352" stroke="#8d6f4a" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M370 152 L344 160 M370 152 L396 160" stroke="#c9a06a" stroke-opacity="0.75" stroke-width="1.6"/>
+    <path d="M344 154 L396 154 L389 288 L380 304 L370 288 L360 304 L351 288 Z" fill="url(#banner)"/>
+    <path d="M340 154 L400 154" stroke="#c9a06a" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M352 166 L388 166" stroke="#c9a06a" stroke-opacity="0.55" stroke-width="1.4"/>
+    <path d="M354 286 L386 286" stroke="#8a6b47" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="370" cy="139" r="3.4" fill="#e2b577"/>
+  </g>
+
+  <!-- 明角灯：荣国府三个大字 -->
+  <g>
+    <circle cx="140" cy="238" r="106" fill="url(#lampglow)"/>
+    <rect x="136" y="286" width="8" height="92" fill="url(#wood)"/>
+    <rect x="108" y="282" width="64" height="6" rx="2" fill="#6b432c"/>
+    <path d="M86 186 L194 186 L182 168 L98 168 Z" fill="#6b432c" stroke="#c9a06a" stroke-opacity="0.5" stroke-width="1"/>
+    <rect x="94" y="186" width="92" height="104" rx="12" fill="url(#lampbody)" stroke="#f9ecc9" stroke-opacity="0.85" stroke-width="1.6"/>
+    <rect x="103" y="195" width="74" height="86" rx="8" fill="none" stroke="#8a5a2c" stroke-opacity="0.45" stroke-width="1.2"/>
+    <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" fill="#5c3312" text-anchor="middle">
+      <text x="140" y="221">荣</text>
+      <text x="140" y="249">国</text>
+      <text x="140" y="277">府</text>
+    </g>
+    <path d="M124 290 L156 290 L152 298 L128 298 Z" fill="#6b432c"/>
+    <path d="M140 298 L140 312" stroke="#b9863f" stroke-width="2"/>
+  </g>
+
+  <!-- 底部压暗，托住标题 -->
+  <rect x="0" y="366" width="800" height="234" fill="url(#fade)"/>
+
+    <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="46" font-weight="800" letter-spacing="2">卯正二刻，一例清白</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第十四回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1526"/>
+      <stop offset="55%" stop-color="#1b1a30"/>
+      <stop offset="100%" stop-color="#3d1626"/>
+    </linearGradient>
+    <linearGradient id="doorlight" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#f3d3a0" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#f3d3a0" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#f3d3a0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="doorwood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a2b22"/>
+      <stop offset="100%" stop-color="#291d16"/>
+    </linearGradient>
+    <radialGradient id="moonglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f6e2b3" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#f6e2b3" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- 星子 -->
+  <g fill="#f6e2b3">
+    <circle cx="82" cy="60" r="2" opacity="0.7"/>
+    <circle cx="140" cy="112" r="1.4" opacity="0.5"/>
+    <circle cx="226" cy="48" r="1.8" opacity="0.6"/>
+    <circle cx="296" cy="98" r="1.2" opacity="0.45"/>
+    <circle cx="86" cy="196" r="1.5" opacity="0.4"/>
+    <circle cx="180" cy="160" r="1.2" opacity="0.4"/>
+    <circle cx="720" cy="56" r="1.8" opacity="0.6"/>
+    <circle cx="756" cy="112" r="1.4" opacity="0.5"/>
+    <circle cx="676" cy="82" r="1.2" opacity="0.45"/>
+    <circle cx="748" cy="262" r="1.5" opacity="0.45"/>
+  </g>
+
+  <!-- 冷月（右上） -->
+  <circle cx="606" cy="96" r="84" fill="url(#moonglow)"/>
+  <circle cx="606" cy="96" r="46" fill="#f6e2b3" fill-opacity="0.12"/>
+  <circle cx="606" cy="96" r="46" fill="none" stroke="#f6e2b3" stroke-opacity="0.25" stroke-width="1.5"/>
+
+  <!-- 一扇半掩的旧门：门楣 - 两扇门板 - 门缝一线光 - 门槛 -->
+  <rect x="312" y="118" width="176" height="16" rx="3" fill="#241a14"/>
+  <rect x="312" y="134" width="176" height="4" fill="#1a130f"/>
+
+  <!-- 左门板 -->
+  <path d="M320 138 L396 138 L396 366 L320 366 Z" fill="url(#doorwood)"/>
+  <!-- 右门板 -->
+  <path d="M404 138 L480 138 L480 366 L404 366 Z" fill="url(#doorwood)"/>
+
+  <!-- 门缝里透出的一线暖光 -->
+  <rect x="396" y="156" width="8" height="210" fill="url(#doorlight)"/>
+
+  <!-- 门框边 -->
+  <rect x="312" y="118" width="8" height="248" fill="#1a130f"/>
+  <rect x="480" y="118" width="8" height="248" fill="#1a130f"/>
+
+  <!-- 旧木纹 -->
+  <g stroke="#1f1710" stroke-width="2" opacity="0.45">
+    <line x1="332" y1="150" x2="332" y2="360"/>
+    <line x1="386" y1="146" x2="386" y2="362"/>
+    <line x1="414" y1="146" x2="414" y2="362"/>
+    <line x1="468" y1="150" x2="468" y2="360"/>
+  </g>
+
+  <!-- 门上的对联（竖排） -->
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#f3d3a0" fill-opacity="0.72" text-anchor="middle">
+    <!-- 上联在右门板 -->
+    <text x="442" y="176">身</text>
+    <text x="442" y="204">后</text>
+    <text x="442" y="232">有</text>
+    <text x="442" y="260">余</text>
+    <text x="442" y="288">忘</text>
+    <text x="442" y="316">缩</text>
+    <text x="442" y="344">手</text>
+    <!-- 下联在左门板 -->
+    <text x="358" y="176">眼</text>
+    <text x="358" y="204">前</text>
+    <text x="358" y="232">无</text>
+    <text x="358" y="260">路</text>
+    <text x="358" y="288">想</text>
+    <text x="358" y="316">回</text>
+    <text x="358" y="344">头</text>
+  </g>
+
+  <!-- 门槛 -->
+  <rect x="300" y="366" width="200" height="14" rx="3" fill="#241a14"/>
+  <rect x="288" y="380" width="224" height="8" fill="#12100f" opacity="0.7"/>
+
+  <!-- 门前一点微光 -->
+  <ellipse cx="400" cy="382" rx="80" ry="7" fill="#f3d3a0" opacity="0.06"/>
+
+  <!-- 标题 -->
+  <text x="400" y="410" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="54" font-weight="800" letter-spacing="3">身后有余忘缩手</text>
+  <text x="400" y="458" text-anchor="middle" fill="#f3d3a0"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="500" letter-spacing="3">读《红楼梦》· 第二回</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="264" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="302" y="499" text-anchor="middle">曹雪芹</text>
+    <rect x="350" y="478" width="84" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="392" y="499" text-anchor="middle">红楼梦</text>
+    <rect x="444" y="478" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="490" y="499" text-anchor="middle">读书笔记</text>
+  </g>
+</svg>

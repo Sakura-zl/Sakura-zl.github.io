@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a1a5e"/>
+      <stop offset="55%" stop-color="#4a2d9c"/>
+      <stop offset="100%" stop-color="#8a5fd6"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g opacity="0.10" stroke="#ffffff" stroke-width="1">
+    <path d="M0 120 H800 M0 240 H800 M0 360 H800 M0 480 H800"/>
+    <path d="M120 0 V600 M240 0 V600 M360 0 V600 M480 0 V600 M600 0 V600 M720 0 V600"/>
+  </g>
+  <circle cx="400" cy="255" r="170" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+  <g filter="url(#glow)">
+
+    <!-- 书签 + 网页网格 -->
+    <rect x="300" y="190" width="200" height="140" rx="14" fill="#3a2580" stroke="#b388ff" stroke-width="2.5"/>
+    <path d="M300 222 H500" stroke="#b388ff" stroke-width="2"/>
+    <circle cx="316" cy="206" r="3.5" fill="#b388ff"/><circle cx="329" cy="206" r="3.5" fill="#b388ff"/><circle cx="342" cy="206" r="3.5" fill="#b388ff"/>
+    <!-- 卡片网格 -->
+    <rect x="318" y="238" width="46" height="34" rx="7" fill="#b388ff" fill-opacity="0.25" stroke="#b388ff" stroke-width="1.5"/>
+    <rect x="376" y="238" width="46" height="34" rx="7" fill="#b388ff" fill-opacity="0.25" stroke="#b388ff" stroke-width="1.5"/>
+    <rect x="434" y="238" width="46" height="34" rx="7" fill="#b388ff" fill-opacity="0.25" stroke="#b388ff" stroke-width="1.5"/>
+    <rect x="318" y="282" width="46" height="34" rx="7" fill="#b388ff" fill-opacity="0.25" stroke="#b388ff" stroke-width="1.5"/>
+    <rect x="376" y="282" width="46" height="34" rx="7" fill="#b388ff" fill-opacity="0.25" stroke="#b388ff" stroke-width="1.5"/>
+    <!-- 书签角标 -->
+    <path d="M452 178 L452 232 L468 222 L484 232 L484 178 Z" fill="#d4b3ff"/>
+
+  </g>
+  <text x="400" y="415" text-anchor="middle" fill="#ffffff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="46" font-weight="700" letter-spacing="2">书签导航页</text>
+  <text x="400" y="467" text-anchor="middle" fill="#d4b3ff"
+        font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="500" letter-spacing="6">从 Git 到博客</text>
+  <g font-family="Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#ffffff" opacity="0.9">
+    <rect x="276" y="478" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="314" y="499" text-anchor="middle">书签</text>
+    <rect x="362" y="478" width="82" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="403" y="499" text-anchor="middle">Hexo</text>
+    <rect x="454" y="478" width="70" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.25"/><text x="489" y="499" text-anchor="middle">Actions</text>
+  </g>
+</svg>
